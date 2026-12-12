@@ -1401,7 +1401,7 @@ and try again.</source>
     <name>CustomizeTreeDialog</name>
     <message>
         <source>Customize tree</source>
-        <translation type="unfinished"/>
+        <translation>自定义树状列表</translation>
     </message>
     <message>
         <source>Clear</source>
