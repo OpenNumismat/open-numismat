@@ -1342,7 +1342,7 @@ and try again.</source>
     </message>
     <message>
         <source>CAD - Canadian dollar</source>
-        <translation type="unfinished"/>
+        <translation>CAD - 加拿大元</translation>
     </message>
     <message>
         <source>CHF - Swiss franc</source>
