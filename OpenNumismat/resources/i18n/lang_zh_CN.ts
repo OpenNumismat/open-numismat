@@ -1424,7 +1424,7 @@ and try again.</source>
     </message>
     <message>
         <source>Author</source>
-        <translation type="unfinished"/>
+        <translation>雕刻师</translation>
     </message>
     <message>
         <source>Icon</source>
