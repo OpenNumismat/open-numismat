@@ -1362,7 +1362,7 @@ and try again.</source>
     </message>
     <message>
         <source>HUF - Hungarian forint</source>
-        <translation type="unfinished"/>
+        <translation>HUF - 匈牙利福林</translation>
     </message>
     <message>
         <source>INR - Indian rupee</source>
