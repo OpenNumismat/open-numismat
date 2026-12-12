@@ -1409,7 +1409,7 @@ and try again.</source>
     </message>
     <message>
         <source>Hold down the Ctrl key to combine two fields (Value + Unit)</source>
-        <translation type="unfinished"/>
+        <translation>按住 Ctrl 键可合并两个字段（面值 + 单位）</translation>
     </message>
 </context>
 <context>
