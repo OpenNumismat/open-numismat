@@ -1338,7 +1338,7 @@ and try again.</source>
     </message>
     <message>
         <source>BYN - Belarusian ruble</source>
-        <translation type="unfinished"/>
+        <translation>BYN - 白俄罗斯卢布</translation>
     </message>
     <message>
         <source>CAD - Canadian dollar</source>
