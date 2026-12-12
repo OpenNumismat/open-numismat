@@ -1394,7 +1394,7 @@ and try again.</source>
     </message>
     <message>
         <source>USD - United States dollar</source>
-        <translation type="unfinished"/>
+        <translation>USD - 美元</translation>
     </message>
 </context>
 <context>
