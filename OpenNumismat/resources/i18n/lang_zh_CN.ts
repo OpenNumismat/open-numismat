@@ -1358,7 +1358,7 @@ and try again.</source>
     </message>
     <message>
         <source>GBP - Pound sterling</source>
-        <translation type="unfinished"/>
+        <translation>GBP - 英镑</translation>
     </message>
     <message>
         <source>HUF - Hungarian forint</source>
