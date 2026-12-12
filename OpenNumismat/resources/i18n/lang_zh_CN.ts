@@ -1326,7 +1326,7 @@ and try again.</source>
     </message>
     <message>
         <source>BRL - Brazilian real</source>
-        <translation type="unfinished"/>
+        <translation>BRL - 巴西雷亚尔</translation>
     </message>
     <message>
         <source>ARS - Argentine peso</source>
