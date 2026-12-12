@@ -1354,7 +1354,7 @@ and try again.</source>
     </message>
     <message>
         <source>EUR - Euro</source>
-        <translation type="unfinished"/>
+        <translation>EUR - 欧元</translation>
     </message>
     <message>
         <source>GBP - Pound sterling</source>
