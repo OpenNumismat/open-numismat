@@ -1382,7 +1382,7 @@ and try again.</source>
     </message>
     <message>
         <source>SEK - Swedish krona</source>
-        <translation type="unfinished"/>
+        <translation>SEK - 瑞典克朗</translation>
     </message>
     <message>
         <source>TRY - Turkish lira</source>
