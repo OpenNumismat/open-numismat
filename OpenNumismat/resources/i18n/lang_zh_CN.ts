@@ -1378,7 +1378,7 @@ and try again.</source>
     </message>
     <message>
         <source>RUB - Russian ruble</source>
-        <translation type="unfinished"/>
+        <translation>RUB - 俄罗斯卢布</translation>
     </message>
     <message>
         <source>SEK - Swedish krona</source>
