@@ -1374,7 +1374,7 @@ and try again.</source>
     </message>
     <message>
         <source>PLN - Polish złoty</source>
-        <translation type="unfinished"/>
+        <translation>PLN - 波兰兹罗提</translation>
     </message>
     <message>
         <source>RUB - Russian ruble</source>
