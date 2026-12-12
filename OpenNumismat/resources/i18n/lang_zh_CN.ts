@@ -1350,7 +1350,7 @@ and try again.</source>
     </message>
     <message>
         <source>CZK - Czech koruna</source>
-        <translation type="unfinished"/>
+        <translation>CZK - 捷克克朗</translation>
     </message>
     <message>
         <source>EUR - Euro</source>
