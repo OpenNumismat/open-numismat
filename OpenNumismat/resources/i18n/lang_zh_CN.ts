@@ -1370,7 +1370,7 @@ and try again.</source>
     </message>
     <message>
         <source>NOK - Norwegian krone</source>
-        <translation type="unfinished"/>
+        <translation>NOK - 挪威克朗</translation>
     </message>
     <message>
         <source>PLN - Polish złoty</source>
