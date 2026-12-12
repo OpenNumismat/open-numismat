@@ -1330,7 +1330,7 @@ and try again.</source>
     </message>
     <message>
         <source>ARS - Argentine peso</source>
-        <translation type="unfinished"/>
+        <translation>ARS - 阿根廷比索</translation>
     </message>
     <message>
         <source>AUD - Australian dollar</source>
