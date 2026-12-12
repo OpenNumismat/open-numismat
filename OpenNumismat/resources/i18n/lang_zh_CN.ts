@@ -1334,7 +1334,7 @@ and try again.</source>
     </message>
     <message>
         <source>AUD - Australian dollar</source>
-        <translation type="unfinished"/>
+        <translation>AUD - 澳大利亚元</translation>
     </message>
     <message>
         <source>BYN - Belarusian ruble</source>
