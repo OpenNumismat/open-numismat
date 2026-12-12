@@ -1322,7 +1322,7 @@ and try again.</source>
     <name>Currency</name>
     <message>
         <source>BGN - Bulgarian lev</source>
-        <translation type="unfinished"/>
+        <translation>BGN - 保加利亚列弗</translation>
     </message>
     <message>
         <source>BRL - Brazilian real</source>
