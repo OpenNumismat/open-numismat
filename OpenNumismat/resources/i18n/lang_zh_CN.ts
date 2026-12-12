@@ -1386,7 +1386,7 @@ and try again.</source>
     </message>
     <message>
         <source>TRY - Turkish lira</source>
-        <translation type="unfinished"/>
+        <translation>TRY - 土耳其里拉</translation>
     </message>
     <message>
         <source>UAH - Ukrainian hryvnia</source>
