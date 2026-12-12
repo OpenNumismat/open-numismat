@@ -1390,7 +1390,7 @@ and try again.</source>
     </message>
     <message>
         <source>UAH - Ukrainian hryvnia</source>
-        <translation type="unfinished"/>
+        <translation>UAH - 乌克兰格里夫纳</translation>
     </message>
     <message>
         <source>USD - United States dollar</source>
