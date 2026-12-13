@@ -2631,7 +2631,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished"/>
+        <translation>输入</translation>
     </message>
     <message>
         <source>Synchronize...</source>
@@ -3211,7 +3211,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished"/>
+        <translation>输入</translation>
     </message>
     <message>
         <source>Chart settings</source>
