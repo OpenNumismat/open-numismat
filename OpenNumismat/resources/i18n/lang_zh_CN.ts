@@ -2876,7 +2876,7 @@ drag-n-drop to add an image)</source>
     <name>PasswordSetDialog</name>
     <message>
         <source>Set password</source>
-        <translation type="unfinished"/>
+        <translation>设置密码</translation>
     </message>
     <message>
         <source>Current password</source>
