@@ -2833,7 +2833,7 @@ drag-n-drop to add an image)</source>
     <name>NGCBarcodeDialog</name>
     <message>
         <source>NGC barcode parser</source>
-        <translation type="unfinished"/>
+        <translation>NGC 条码解析器</translation>
     </message>
 </context>
 <context>
