@@ -3363,7 +3363,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Day</source>
-        <translation type="unfinished"/>
+        <translation>日</translation>
     </message>
     <message>
         <source>Items:</source>
