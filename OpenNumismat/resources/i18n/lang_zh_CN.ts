@@ -3097,7 +3097,8 @@ drag-n-drop to add an image)</source>
     <message>
         <source>Can't open reference:
 %s</source>
-        <translation type="unfinished"/>
+        <translation>无法打开参考资料：
+%s</translation>
     </message>
     <message>
         <source>Can't open reference:
