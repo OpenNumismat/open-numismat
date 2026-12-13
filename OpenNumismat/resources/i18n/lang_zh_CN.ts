@@ -2723,7 +2723,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Toolbar</source>
-        <translation type="unfinished"/>
+        <translation>工具栏</translation>
     </message>
     <message>
         <source>Quick search</source>
