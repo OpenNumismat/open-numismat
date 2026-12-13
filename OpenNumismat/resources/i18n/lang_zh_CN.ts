@@ -2488,7 +2488,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Maps</source>
-        <translation type="unfinished"/>
+        <translation>地图</translation>
     </message>
     <message>
         <source>Style</source>
