@@ -385,7 +385,7 @@ Close the file and try again.</source>
     </message>
     <message>
         <source>Collection %s in wrong format</source>
-        <translation type="unfinished"/>
+        <translation>藏品库 %s 格式错误</translation>
     </message>
     <message>
         <source>Collection %s a newer version.
