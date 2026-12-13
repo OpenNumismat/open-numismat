@@ -4018,7 +4018,7 @@ Add a new one first.</source>
     </message>
     <message>
         <source>Importing from %s</source>
-        <translation type="unfinished"/>
+        <translation>正在从 %s 导入</translation>
     </message>
     <message>
         <source>&apos;%s&apos; is not a valid database</source>
@@ -4041,7 +4041,7 @@ Add a new one first.</source>
     </message>
     <message>
         <source>Importing from %s</source>
-        <translation type="unfinished"/>
+        <translation>正在从 %s 导入</translation>
     </message>
 </context>
 <context>
