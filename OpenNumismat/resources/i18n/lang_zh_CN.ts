@@ -3790,7 +3790,8 @@ Add a new one first.</source>
     <message>
         <source>Can't remove latest opened page.
 Add a new one first.</source>
-        <translation type="unfinished"/>
+        <translation>无法移除最后打开的页面。
+请先新建一个页面。</translation>
     </message>
     <message>
         <source>Remove the page &apos;%s&apos; permanently?</source>
