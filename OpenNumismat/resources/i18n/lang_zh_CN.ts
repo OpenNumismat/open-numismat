@@ -2339,7 +2339,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Clear cache</source>
-        <translation type="unfinished"/>
+        <translation>清除缓存</translation>
     </message>
     <message>
         <source>Import cache cleared</source>
