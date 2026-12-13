@@ -1866,7 +1866,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>Image not ready. Please try again later</source>
-        <translation type="unfinished"/>
+        <translation>图片尚未就绪，请稍后重试。</translation>
     </message>
 </context>
 <context>
