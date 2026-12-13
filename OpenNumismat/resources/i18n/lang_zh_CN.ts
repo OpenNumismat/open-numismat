@@ -3299,7 +3299,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Legend position</source>
-        <translation type="unfinished"/>
+        <translation>图例位置</translation>
     </message>
     <message>
         <source>Nice years (Area)</source>
