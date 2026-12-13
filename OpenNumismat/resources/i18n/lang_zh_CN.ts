@@ -2575,7 +2575,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Change view</source>
-        <translation type="unfinished"/>
+        <translation>切换视图</translation>
     </message>
     <message>
         <source>Info panel</source>
