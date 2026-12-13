@@ -1238,7 +1238,8 @@ The application will need to restart now.</source>
         <source>Colnect API changed.
 Please clear import cache from Settings-&gt;Import-&gt;Clear cache
 and try again.</source>
-        <translation type="unfinished"/>
+        <translation>Colnect API 已变更。
+请在 设置 → 导入 → 清除缓存 中清空导入缓存，然后重试。</translation>
     </message>
 </context>
 <context>
