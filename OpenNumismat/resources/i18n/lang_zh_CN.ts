@@ -3592,7 +3592,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Average earn per item: %s</source>
-        <translation type="unfinished"/>
+        <translation>单件平均收益：%s</translation>
     </message>
     <message>
         <source>Total (paid - earned): %s</source>
