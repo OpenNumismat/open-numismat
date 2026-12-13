@@ -2869,7 +2869,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Incorrect password</source>
-        <translation type="unfinished"/>
+        <translation>密码错误</translation>
     </message>
 </context>
 <context>
@@ -2900,7 +2900,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Incorrect password</source>
-        <translation type="unfinished"/>
+        <translation>密码错误</translation>
     </message>
 </context>
 <context>
