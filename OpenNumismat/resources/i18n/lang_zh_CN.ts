@@ -3025,30 +3025,30 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Page setup</source>
-        <translation type="unfinished"/>
+        <translation>页面设置</translation>
     </message>
 </context>
 <context>
     <name>Reference</name>
     <message>
         <source>C</source>
-        <translation type="unfinished"/>
+        <translation>C</translation>
     </message>
     <message>
         <source>P</source>
-        <translation type="unfinished"/>
+        <translation>P</translation>
     </message>
     <message>
         <source>U</source>
-        <translation type="unfinished"/>
+        <translation>U</translation>
     </message>
     <message>
         <source>S</source>
-        <translation type="unfinished"/>
+        <translation>S</translation>
     </message>
     <message>
         <source>G</source>
-        <translation type="unfinished"/>
+        <translation>G</translation>
     </message>
     <message>
         <source>F</source>
@@ -3056,19 +3056,19 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Q</source>
-        <translation type="unfinished"/>
+        <translation>Q</translation>
     </message>
     <message>
         <source>R</source>
-        <translation type="unfinished"/>
+        <translation>R</translation>
     </message>
     <message>
         <source>T</source>
-        <translation type="unfinished"/>
+        <translation>T</translation>
     </message>
     <message>
         <source>D</source>
-        <translation type="unfinished"/>
+        <translation>D</translation>
     </message>
     <message>
         <source>Place</source>
@@ -3088,11 +3088,11 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>M</source>
-        <translation type="unfinished"/>
+        <translation>M</translation>
     </message>
     <message>
         <source>Open reference</source>
-        <translation type="unfinished"/>
+        <translation>打开参考文献</translation>
     </message>
     <message>
         <source>Can't open reference:
@@ -3136,18 +3136,18 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Del</source>
-        <translation type="unfinished"/>
+        <translation>删除</translation>
     </message>
     <message>
         <source>Sort</source>
-        <translation type="unfinished"/>
+        <translation>排序</translation>
     </message>
 </context>
 <context>
     <name>Report</name>
     <message>
         <source>Generating report</source>
-        <translation type="unfinished"/>
+        <translation>正在生成报告</translation>
     </message>
     <message>
         <source>Cancel</source>
@@ -3793,7 +3793,7 @@ Add a new one first.</source>
     </message>
     <message>
         <source>Remove pages</source>
-        <translation type="unfinished"/>
+        <translation>移除页面</translation>
     </message>
     <message>
         <source>Remove all closed pages permanently?</source>
@@ -3804,7 +3804,7 @@ Add a new one first.</source>
     <name>TableDialog</name>
     <message>
         <source>Select columns</source>
-        <translation type="unfinished"/>
+        <translation>选择列</translation>
     </message>
     <message>
         <source>First row is header (column names)</source>
@@ -3831,11 +3831,11 @@ Add a new one first.</source>
     </message>
     <message>
         <source>Sort</source>
-        <translation type="unfinished"/>
+        <translation>排序</translation>
     </message>
     <message>
         <source>Save tags</source>
-        <translation type="unfinished"/>
+        <translation>保存标签</translation>
     </message>
     <message>
         <source>Something went wrong when saving. Please restart</source>
