@@ -1474,7 +1474,7 @@ and try again.</source>
     </message>
     <message>
         <source>Total paid price is negative. Save?</source>
-        <translation type="unfinished"/>
+        <translation>实付总金额为负数，是否保存？</translation>
     </message>
     <message>
         <source>Pay price is great than total paid price. Save?</source>
