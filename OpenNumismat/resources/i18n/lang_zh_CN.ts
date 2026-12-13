@@ -2500,19 +2500,19 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Large</source>
-        <translation>大尺寸</translation>
+        <translation>大</translation>
     </message>
     <message>
         <source>Huge</source>
-        <translation type="unfinished"/>
+        <translation>超大</translation>
     </message>
     <message>
         <source>Font size</source>
-        <translation type="unfinished"/>
+        <translation>字体大小</translation>
     </message>
     <message>
         <source>Select reference</source>
-        <translation type="unfinished"/>
+        <translation>选择参考资料</translation>
     </message>
     <message>
         <source>Image background color</source>
@@ -2520,19 +2520,19 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Use webcam</source>
-        <translation type="unfinished"/>
+        <translation>使用摄像头</translation>
     </message>
     <message>
         <source>Show counter in tree and statistics</source>
-        <translation type="unfinished"/>
+        <translation>在目录树和统计面板中显示计数</translation>
     </message>
     <message>
         <source>Make autobackup after record changes:</source>
-        <translation type="unfinished"/>
+        <translation>记录变更后自动备份：</translation>
     </message>
     <message>
         <source>Verify SSL certificate</source>
-        <translation type="unfinished"/>
+        <translation>验证 SSL 证书</translation>
     </message>
     <message>
         <source>System</source>
@@ -2540,11 +2540,11 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Light</source>
-        <translation type="unfinished"/>
+        <translation>浅色</translation>
     </message>
     <message>
         <source>Dark</source>
-        <translation type="unfinished"/>
+        <translation>深色</translation>
     </message>
     <message>
         <source>Color scheme</source>
@@ -3219,7 +3219,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Light</source>
-        <translation type="unfinished"/>
+        <translation>浅色</translation>
     </message>
     <message>
         <source>Blue Cerulean</source>
@@ -3227,7 +3227,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Dark</source>
-        <translation type="unfinished"/>
+        <translation>深色</translation>
     </message>
     <message>
         <source>Brown Sand</source>
