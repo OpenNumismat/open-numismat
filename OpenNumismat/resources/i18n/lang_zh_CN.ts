@@ -3560,7 +3560,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Count wish: %d</source>
-        <translation type="unfinished"/>
+        <translation>愿望清单数量：%d</translation>
     </message>
     <message>
         <source>Count sales: %d</source>
