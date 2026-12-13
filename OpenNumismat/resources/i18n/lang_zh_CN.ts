@@ -2943,7 +2943,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Report saving failed</source>
-        <translation type="unfinished"/>
+        <translation>报告保存失败</translation>
     </message>
 </context>
 <context>
