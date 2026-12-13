@@ -3366,7 +3366,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Sum per:</source>
-        <translation type="unfinished"/>
+        <translation>汇总依据：</translation>
     </message>
     <message>
         <source>Year</source>
