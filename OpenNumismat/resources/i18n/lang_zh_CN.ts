@@ -2759,7 +2759,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Before importing you should export existing collection from uCoin.net to Microsoft Excel (XLS) or Comma-Separated (CSV) format.</source>
-        <translation type="unfinished"/>
+        <translation>导入前，请先在 uCoin.net 将现有藏品导出为 Microsoft Excel（XLS）或逗号分隔（CSV）格式。</translation>
     </message>
     <message>
         <source>Open collection</source>
