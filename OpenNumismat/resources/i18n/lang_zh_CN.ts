@@ -2775,7 +2775,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Create new collection or open one of the existing</source>
-        <translation type="unfinished"/>
+        <translation>新建藏品库，或打开已有藏品库</translation>
     </message>
     <message>
         <source>%s is freeware licensed under a GPLv3.</source>
@@ -2783,15 +2783,15 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Updates</source>
-        <translation type="unfinished"/>
+        <translation>更新</translation>
     </message>
     <message>
         <source>You already have the latest version.</source>
-        <translation type="unfinished"/>
+        <translation>你已经是最新版本。</translation>
     </message>
     <message>
         <source>New version</source>
-        <translation type="unfinished"/>
+        <translation>新版本</translation>
     </message>
     <message>
         <source>New version is available. Download it now?</source>
