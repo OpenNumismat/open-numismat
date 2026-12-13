@@ -3756,7 +3756,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Enter new list title</source>
-        <translation type="unfinished"/>
+        <translation>输入新列表标题</translation>
     </message>
     <message>
         <source>Remove page</source>
