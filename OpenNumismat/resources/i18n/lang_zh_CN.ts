@@ -2495,7 +2495,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Get metal prices from Finance Service with currency:</source>
-        <translation type="unfinished"/>
+        <translation>通过金融服务获取金属价格，计价货币：</translation>
     </message>
     <message>
         <source>Maps</source>
