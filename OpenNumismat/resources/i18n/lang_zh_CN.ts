@@ -2361,7 +2361,7 @@ drag-n-drop to add an image)</source>
     <name>ListView</name>
     <message>
         <source>Select columns...</source>
-        <translation type="unfinished"/>
+        <translation>选择列...</translation>
     </message>
     <message>
         <source>Hide</source>
@@ -3711,7 +3711,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Select columns...</source>
-        <translation type="unfinished"/>
+        <translation>选择列...</translation>
     </message>
     <message>
         <source>Close</source>
