@@ -2251,7 +2251,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Error: %s</source>
-        <translation type="unfinished"/>
+        <translation>错误：%s</translation>
     </message>
     <message>
         <source>Field 1: %s</source>
