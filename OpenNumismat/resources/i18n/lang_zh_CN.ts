@@ -2691,7 +2691,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Report...</source>
-        <translation type="unfinished"/>
+        <translation>报告...</translation>
     </message>
     <message>
         <source>Save current list...</source>
