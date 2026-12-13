@@ -3104,7 +3104,9 @@ drag-n-drop to add an image)</source>
         <source>Can't open reference:
 %s
 Created new one</source>
-        <translation type="unfinished"/>
+        <translation>无法打开参考资料：
+%s
+已新建一个参考资料</translation>
     </message>
     <message>
         <source>Create reference</source>
