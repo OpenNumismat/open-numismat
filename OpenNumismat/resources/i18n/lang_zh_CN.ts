@@ -2814,7 +2814,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Search by image...</source>
-        <translation type="unfinished"/>
+        <translation>使用图片搜索...</translation>
     </message>
     <message>
         <source>Year calculator</source>
