@@ -2476,7 +2476,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Default template</source>
-        <translation type="unfinished"/>
+        <translation>默认模板</translation>
     </message>
     <message>
         <source>Use built-in image viewer</source>
