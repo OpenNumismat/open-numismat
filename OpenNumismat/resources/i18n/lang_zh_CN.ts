@@ -2727,7 +2727,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Quick search</source>
-        <translation type="unfinished"/>
+        <translation>快速搜索</translation>
     </message>
     <message>
         <source>Settings</source>
