@@ -3653,7 +3653,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Platinum price</source>
-        <translation type="unfinished"/>
+        <translation>铂价格</translation>
     </message>
     <message>
         <source>Palladium coins</source>
