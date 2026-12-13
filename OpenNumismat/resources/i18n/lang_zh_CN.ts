@@ -2939,7 +2939,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Report saved as %s</source>
-        <translation type="unfinished"/>
+        <translation>报告已保存为 %s</translation>
     </message>
     <message>
         <source>Report saving failed</source>
