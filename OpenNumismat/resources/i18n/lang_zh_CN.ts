@@ -2323,7 +2323,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Trim ID in title</source>
-        <translation type="unfinished"/>
+        <translation>裁剪标题中的 ID</translation>
     </message>
     <message>
         <source>Key</source>
