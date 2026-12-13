@@ -509,7 +509,9 @@ Please update OpenNumismat</source>
         <source>Errors or damage detected:
 
 %s</source>
-        <translation type="unfinished"/>
+        <translation>检测到错误或损坏：
+
+%s</translation>
     </message>
     <message>
         <source>Exporting records</source>
