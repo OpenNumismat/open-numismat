@@ -3247,7 +3247,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Brown Sand</source>
-        <translation type="unfinished"/>
+        <translation>沙褐色</translation>
     </message>
     <message>
         <source>Blue Ncs</source>
