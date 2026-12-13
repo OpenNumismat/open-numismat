@@ -3200,7 +3200,7 @@ Please update OpenNumismat</source>
     <name>SelectColumnsDialog</name>
     <message>
         <source>Columns</source>
-        <translation type="unfinished"/>
+        <translation>列</translation>
     </message>
 </context>
 <context>
