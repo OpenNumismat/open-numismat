@@ -3322,7 +3322,7 @@ Please update OpenNumismat</source>
     <name>StatisticsView</name>
     <message>
         <source>Bar</source>
-        <translation type="unfinished"/>
+        <translation>条形图</translation>
     </message>
     <message>
         <source>Horizontal bar</source>
