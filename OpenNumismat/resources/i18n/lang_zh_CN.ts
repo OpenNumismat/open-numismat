@@ -3620,7 +3620,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Estimation owned: %d</source>
-        <translation type="unfinished"/>
+        <translation>持有估值数量：%d</translation>
     </message>
     <message>
         <source>Estimation wish: %d</source>
