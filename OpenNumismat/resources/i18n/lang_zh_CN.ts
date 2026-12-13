@@ -2460,11 +2460,11 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Reliable</source>
-        <translation type="unfinished"/>
+        <translation>可靠</translation>
     </message>
     <message>
         <source>Fast</source>
-        <translation type="unfinished"/>
+        <translation>迅速</translation>
     </message>
     <message>
         <source>Extra fast (dangerous)</source>
