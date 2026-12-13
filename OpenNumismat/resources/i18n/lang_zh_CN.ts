@@ -3267,7 +3267,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Chart theme</source>
-        <translation type="unfinished"/>
+        <translation>图表主题</translation>
     </message>
     <message>
         <source>Multicolor</source>
