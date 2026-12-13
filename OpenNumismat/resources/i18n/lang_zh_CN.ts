@@ -1676,7 +1676,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>(Blanks)</source>
-        <translation type="unfinished"/>
+        <translation>（空白项）</translation>
     </message>
     <message>
         <source>Filter</source>
