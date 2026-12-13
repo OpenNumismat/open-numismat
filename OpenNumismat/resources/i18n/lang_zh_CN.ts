@@ -3021,7 +3021,7 @@ drag-n-drop to add an image)</source>
     <name>QPrintPreviewDialog</name>
     <message>
         <source>Print</source>
-        <translation type="unfinished"/>
+        <translation>打印</translation>
     </message>
     <message>
         <source>Page setup</source>
