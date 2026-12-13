@@ -3628,7 +3628,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Count images: %d</source>
-        <translation type="unfinished"/>
+        <translation>图片数量：%d</translation>
     </message>
     <message>
         <source>Platinum</source>
