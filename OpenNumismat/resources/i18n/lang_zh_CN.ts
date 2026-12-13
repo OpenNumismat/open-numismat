@@ -3251,7 +3251,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Blue Ncs</source>
-        <translation type="unfinished"/>
+        <translation>NCS 蓝</translation>
     </message>
     <message>
         <source>High Contrast</source>
