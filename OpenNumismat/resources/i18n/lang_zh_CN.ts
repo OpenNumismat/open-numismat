@@ -2296,7 +2296,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Secret</source>
-        <translation type="unfinished"/>
+        <translation>密钥</translation>
     </message>
     <message>
         <source>AppID</source>
