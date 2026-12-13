@@ -1505,7 +1505,7 @@ and try again.</source>
     </message>
     <message>
         <source>New subtag</source>
-        <translation type="unfinished"/>
+        <translation>新建子标签</translation>
     </message>
     <message>
         <source>Rename</source>
