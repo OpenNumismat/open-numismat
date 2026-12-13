@@ -3657,7 +3657,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Palladium coins</source>
-        <translation type="unfinished"/>
+        <translation>钯币</translation>
     </message>
     <message>
         <source>Palladium weight</source>
