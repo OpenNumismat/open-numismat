@@ -2638,7 +2638,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Set password...</source>
-        <translation type="unfinished"/>
+        <translation>设置密码…</translation>
     </message>
     <message>
         <source>Import</source>
