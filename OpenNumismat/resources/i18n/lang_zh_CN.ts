@@ -3747,7 +3747,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Save sort order</source>
-        <translation type="unfinished"/>
+        <translation>保存排序</translation>
     </message>
     <message>
         <source>Customize tree...</source>
