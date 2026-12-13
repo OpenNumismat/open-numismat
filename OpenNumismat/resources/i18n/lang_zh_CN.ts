@@ -1672,7 +1672,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>(Select all)</source>
-        <translation type="unfinished"/>
+        <translation>（全选）</translation>
     </message>
     <message>
         <source>(Blanks)</source>
