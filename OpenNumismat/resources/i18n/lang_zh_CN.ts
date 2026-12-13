@@ -2790,7 +2790,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>%s is freeware licensed under a GPLv3.</source>
-        <translation type="unfinished"/>
+        <translation>%s 是基于 GPLv3 协议发布的免费软件。</translation>
     </message>
     <message>
         <source>Updates</source>
