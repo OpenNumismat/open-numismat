@@ -2861,7 +2861,7 @@ drag-n-drop to add an image)</source>
     <name>PasswordDialog</name>
     <message>
         <source>Password</source>
-        <translation type="unfinished"/>
+        <translation>密码</translation>
     </message>
     <message>
         <source>Open collection</source>
