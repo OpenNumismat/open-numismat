@@ -3665,7 +3665,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Palladium price</source>
-        <translation type="unfinished"/>
+        <translation>钯金价格</translation>
     </message>
     <message>
         <source>calculated for %d coins</source>
