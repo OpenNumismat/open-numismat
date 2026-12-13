@@ -1902,7 +1902,7 @@ Do you want to send an error message to the author?</source>
     <name>GraderLineEdit</name>
     <message>
         <source>View on grader site</source>
-        <translation type="unfinished"/>
+        <translation>在评级网站查看</translation>
     </message>
 </context>
 <context>
