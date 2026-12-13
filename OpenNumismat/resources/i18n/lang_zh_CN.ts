@@ -2884,7 +2884,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>New password</source>
-        <translation>更新密码</translation>
+        <translation>新设密码</translation>
     </message>
     <message>
         <source>Confirm password</source>
