@@ -2671,7 +2671,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Details</source>
-        <translation type="unfinished"/>
+        <translation>详情</translation>
     </message>
     <message>
         <source>&amp;View</source>
