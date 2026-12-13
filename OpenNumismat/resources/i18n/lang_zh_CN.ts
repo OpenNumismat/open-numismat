@@ -2747,7 +2747,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Import pre-defined coins?</source>
-        <translation type="unfinished"/>
+        <translation>导入预设币种？</translation>
     </message>
     <message>
         <source>Before importing you should export existing collection from Collection Studio to XML Table (choose Collection Studio menu Tools &gt; Export...).</source>
