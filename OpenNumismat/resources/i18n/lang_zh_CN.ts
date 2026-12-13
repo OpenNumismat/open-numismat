@@ -1533,7 +1533,7 @@ and try again.</source>
     </message>
     <message>
         <source>Add icon...</source>
-        <translation type="unfinished"/>
+        <translation>添加图标…</translation>
     </message>
     <message>
         <source>Paste icon</source>
@@ -2418,7 +2418,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Add icon...</source>
-        <translation type="unfinished"/>
+        <translation>添加图标…</translation>
     </message>
     <message>
         <source>Paste icon</source>
