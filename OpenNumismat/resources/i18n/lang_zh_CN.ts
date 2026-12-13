@@ -1176,7 +1176,7 @@ The application will need to restart now.</source>
     <name>ColnectDialog</name>
     <message>
         <source>Catalog information courtesy of &lt;a href=&quot;https://colnect.com/&quot;&gt;Colnect&lt;/a&gt;, an online collectors community.</source>
-        <translation type="unfinished"/>
+        <translation>目录信息由线上收藏爱好者社区&lt;a href=&quot;https://colnect.com/&quot;&gt; Colnect &lt;/a&gt;提供。</translation>
     </message>
     <message>
         <source>Coins</source>
