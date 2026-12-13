@@ -3752,7 +3752,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Rename list</source>
-        <translation type="unfinished"/>
+        <translation>重命名列表</translation>
     </message>
     <message>
         <source>Enter new list title</source>
