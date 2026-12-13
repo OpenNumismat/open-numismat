@@ -2730,7 +2730,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>&amp;Help</source>
-        <translation type="unfinished"/>
+        <translation>&amp;帮助</translation>
     </message>
     <message>
         <source>Toolbar</source>
