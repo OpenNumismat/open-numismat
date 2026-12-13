@@ -3803,7 +3803,7 @@ Add a new one first.</source>
     </message>
     <message>
         <source>Remove all closed pages permanently?</source>
-        <translation type="unfinished"/>
+        <translation>是否永久移除所有已关闭页面？</translation>
     </message>
 </context>
 <context>
@@ -3814,7 +3814,7 @@ Add a new one first.</source>
     </message>
     <message>
         <source>First row is header (column names)</source>
-        <translation type="unfinished"/>
+        <translation>首行为表头（列名称）</translation>
     </message>
 </context>
 <context>
@@ -3930,7 +3930,7 @@ Add a new one first.</source>
     </message>
     <message>
         <source>Select file from disc</source>
-        <translation type="unfinished"/>
+        <translation>从磁盘选择文件</translation>
     </message>
     <message>
         <source>Select file</source>
@@ -4022,11 +4022,11 @@ Add a new one first.</source>
     </message>
     <message>
         <source>&apos;%s&apos; is not a valid database</source>
-        <translation type="unfinished"/>
+        <translation>&apos;% s&apos; 不是有效的数据库</translation>
     </message>
     <message>
         <source>DB server connection problem. Check additional software.</source>
-        <translation type="unfinished"/>
+        <translation>数据库服务器连接异常，请检查相关配套软件。</translation>
     </message>
 </context>
 <context>
