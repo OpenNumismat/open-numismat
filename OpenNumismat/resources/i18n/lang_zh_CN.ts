@@ -1521,7 +1521,7 @@ and try again.</source>
     </message>
     <message>
         <source>This tag has already been added</source>
-        <translation type="unfinished"/>
+        <translation>该标签已添加</translation>
     </message>
     <message>
         <source>Enter value</source>
