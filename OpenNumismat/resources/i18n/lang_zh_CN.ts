@@ -2244,7 +2244,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Select directory with pre-defined images</source>
-        <translation type="unfinished"/>
+        <translation>选择预定义图片目录</translation>
     </message>
     <message>
         <source>Error: %s</source>
@@ -2267,7 +2267,7 @@ drag-n-drop to add an image)</source>
     <name>ImportCoinManagePredefined</name>
     <message>
         <source>Select directory with pre-defined images</source>
-        <translation type="unfinished"/>
+        <translation>选择预定义图片目录</translation>
     </message>
 </context>
 <context>
