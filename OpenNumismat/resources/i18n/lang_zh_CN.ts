@@ -3423,7 +3423,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Sale date</source>
-        <translation type="unfinished"/>
+        <translation>出售日期</translation>
     </message>
     <message>
         <source>Precious weight</source>
