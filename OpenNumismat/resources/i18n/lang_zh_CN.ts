@@ -3350,7 +3350,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>GeoChart</source>
-        <translation type="unfinished"/>
+        <translation>地理图表</translation>
     </message>
     <message>
         <source>Chart:</source>
