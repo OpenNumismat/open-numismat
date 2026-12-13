@@ -2896,7 +2896,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>The new password and confirmation password must match</source>
-        <translation type="unfinished"/>
+        <translation>新密码与确认密码必须一致</translation>
     </message>
     <message>
         <source>Incorrect password</source>
