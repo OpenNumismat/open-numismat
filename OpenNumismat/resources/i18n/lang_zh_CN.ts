@@ -2707,7 +2707,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Visit web-site</source>
-        <translation type="unfinished"/>
+        <translation>访问网站</translation>
     </message>
     <message>
         <source>Check for updates</source>
