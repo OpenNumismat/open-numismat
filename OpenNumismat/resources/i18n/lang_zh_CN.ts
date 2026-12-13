@@ -2343,7 +2343,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Import cache cleared</source>
-        <translation type="unfinished"/>
+        <translation>导入缓存已清除</translation>
     </message>
     <message>
         <source>Failed to clear cache</source>
