@@ -560,7 +560,8 @@ Close the file and try again.</source>
     <message>
         <source>Inserted %d coins, updated %d coins.
 The application will need to restart now.</source>
-        <translation type="unfinished"/>
+        <translation>已插入 %d 枚钱币，更新 %d 枚钱币。
+应用现在需要重启。</translation>
     </message>
     <message>
         <source>Collections looks like identical</source>
