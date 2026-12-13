@@ -1439,7 +1439,7 @@ and try again.</source>
     <name>DetailsTabWidget</name>
     <message>
         <source>Nothing to show. Change the coin status on previous tab</source>
-        <translation type="unfinished"/>
+        <translation>暂无内容。请在上一选项卡修改钱币状态。</translation>
     </message>
     <message>
         <source>Pass</source>
@@ -1447,7 +1447,7 @@ and try again.</source>
     </message>
     <message>
         <source>Commission</source>
-        <translation type="unfinished"/>
+        <translation>佣金</translation>
     </message>
 </context>
 <context>
@@ -1839,7 +1839,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>Commission</source>
-        <translation type="unfinished"/>
+        <translation>佣金</translation>
     </message>
     <message>
         <source>Available format 12.5 or 10%</source>
