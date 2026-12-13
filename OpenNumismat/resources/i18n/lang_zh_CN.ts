@@ -2563,7 +2563,7 @@ drag-n-drop to add an image)</source>
     <name>MainWindow</name>
     <message>
         <source>Table view</source>
-        <translation type="unfinished"/>
+        <translation>表格视图</translation>
     </message>
     <message>
         <source>Icon view</source>
