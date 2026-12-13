@@ -3540,7 +3540,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Count owned: %d/%d</source>
-        <translation type="unfinished"/>
+        <translation>持有数量：%d/%d</translation>
     </message>
     <message>
         <source>Gold</source>
