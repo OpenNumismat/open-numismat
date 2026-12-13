@@ -2806,7 +2806,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>New version is available. Download it now?</source>
-        <translation type="unfinished"/>
+        <translation>已有新版本可用，是否立即下载？</translation>
     </message>
     <message>
         <source>Tags...</source>
