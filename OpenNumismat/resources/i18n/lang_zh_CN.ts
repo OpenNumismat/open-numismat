@@ -390,7 +390,8 @@ Close the file and try again.</source>
     <message>
         <source>Collection %s a newer version.
 Please update OpenNumismat</source>
-        <translation type="unfinished"/>
+        <translation>藏品库 %s 由更高版本创建。
+请更新 OpenNumismat。</translation>
     </message>
     <message>
         <source>Create collection</source>
