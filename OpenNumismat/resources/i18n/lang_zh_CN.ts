@@ -3700,7 +3700,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>as of %s</source>
-        <translation type="unfinished"/>
+        <translation>截至 %s</translation>
     </message>
 </context>
 <context>
