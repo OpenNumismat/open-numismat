@@ -1494,7 +1494,7 @@ and try again.</source>
     </message>
     <message>
         <source>Similar record already exists. Save?</source>
-        <translation type="unfinished"/>
+        <translation>已存在相似记录，是否保存？</translation>
     </message>
 </context>
 <context>
