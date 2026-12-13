@@ -1563,7 +1563,8 @@ and try again.</source>
     <message>
         <source>A system error occurred.
 Do you want to send an error message to the author?</source>
-        <translation type="unfinished"/>
+        <translation>发生系统错误。
+是否向开发者发送错误报告？</translation>
     </message>
 </context>
 <context>
