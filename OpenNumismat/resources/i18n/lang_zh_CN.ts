@@ -3342,7 +3342,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Area</source>
-        <translation type="unfinished"/>
+        <translation>地区</translation>
     </message>
     <message>
         <source>GeoChart</source>
