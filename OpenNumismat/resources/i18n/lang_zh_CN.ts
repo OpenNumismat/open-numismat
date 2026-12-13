@@ -1933,7 +1933,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>Move down</source>
-        <translation type="unfinished"/>
+        <translation>下移</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -2398,7 +2398,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Move down</source>
-        <translation type="unfinished"/>
+        <translation>下移</translation>
     </message>
     <message>
         <source>Delete</source>
