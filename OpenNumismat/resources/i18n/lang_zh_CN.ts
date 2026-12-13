@@ -3580,7 +3580,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Paid: %s</source>
-        <translation type="unfinished"/>
+        <translation>已付金额：%s</translation>
     </message>
     <message>
         <source>Average paid per item: %s</source>
