@@ -3755,7 +3755,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source> (clone)</source>
-        <translation type="unfinished"/>
+        <translation>（克隆）</translation>
     </message>
     <message>
         <source>Coins</source>
