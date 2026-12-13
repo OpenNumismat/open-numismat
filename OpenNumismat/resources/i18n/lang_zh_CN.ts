@@ -3427,7 +3427,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Precious weight</source>
-        <translation type="unfinished"/>
+        <translation>贵金属净重</translation>
     </message>
     <message>
         <source>Precious price</source>
