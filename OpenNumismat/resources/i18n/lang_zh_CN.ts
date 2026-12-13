@@ -1620,7 +1620,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>Start bid</source>
-        <translation type="unfinished"/>
+        <translation>起拍价</translation>
     </message>
 </context>
 <context>
