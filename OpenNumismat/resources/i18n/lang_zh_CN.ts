@@ -466,7 +466,8 @@ Please update OpenNumismat</source>
     <message>
         <source>Can't clear attached reference:
 %s</source>
-        <translation type="unfinished"/>
+        <translation>无法清除已关联的参考资料：
+%s</translation>
     </message>
     <message>
         <source>Detach current reference</source>
