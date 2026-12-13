@@ -3926,7 +3926,7 @@ Add a new one first.</source>
     <name>UrlLineEdit</name>
     <message>
         <source>Open specified URL</source>
-        <translation type="unfinished"/>
+        <translation>打开指定网址</translation>
     </message>
     <message>
         <source>Select file from disc</source>
