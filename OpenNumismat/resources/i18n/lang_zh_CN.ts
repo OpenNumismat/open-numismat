@@ -2965,7 +2965,7 @@ drag-n-drop to add an image)</source>
     <name>ProgressChart</name>
     <message>
         <source>Trend</source>
-        <translation type="unfinished"/>
+        <translation>行情走势</translation>
     </message>
     <message>
         <source>Total</source>
@@ -2983,7 +2983,7 @@ drag-n-drop to add an image)</source>
     <name>ProgressPreciousPriceChart</name>
     <message>
         <source>Trend</source>
-        <translation type="unfinished"/>
+        <translation>行情走势</translation>
     </message>
     <message>
         <source>Metal</source>
