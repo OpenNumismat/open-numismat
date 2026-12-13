@@ -1101,7 +1101,7 @@ The application will need to restart now.</source>
     </message>
     <message>
         <source>Convert 0.5 to ½ (support ¼, ⅓, ½, ¾, 1¼, 1½, 2½)</source>
-        <translation type="unfinished"/>
+        <translation>将 0.5 转为 ½（支持 ¼、⅓、½、¾、1¼、1½、2½）</translation>
     </message>
     <message>
         <source>Enable BC</source>
