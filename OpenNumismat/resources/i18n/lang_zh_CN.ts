@@ -3584,7 +3584,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Average paid per item: %s</source>
-        <translation type="unfinished"/>
+        <translation>单件平均购入价：%s</translation>
     </message>
     <message>
         <source>Earned: %s</source>
