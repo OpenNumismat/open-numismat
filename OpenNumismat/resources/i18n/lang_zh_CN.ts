@@ -1677,7 +1677,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>Filter</source>
-        <translation type="unfinished"/>
+        <translation>筛选</translation>
     </message>
 </context>
 <context>
