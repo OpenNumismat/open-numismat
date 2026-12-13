@@ -3588,7 +3588,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Earned: %s</source>
-        <translation type="unfinished"/>
+        <translation>已收益：%s</translation>
     </message>
     <message>
         <source>Average earn per item: %s</source>
