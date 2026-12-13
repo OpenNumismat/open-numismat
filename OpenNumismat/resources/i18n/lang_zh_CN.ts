@@ -3743,7 +3743,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Clear sort order</source>
-        <translation type="unfinished"/>
+        <translation>清除排序</translation>
     </message>
     <message>
         <source>Save sort order</source>
