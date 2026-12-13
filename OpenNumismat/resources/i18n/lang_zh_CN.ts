@@ -3649,7 +3649,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Platinum weight</source>
-        <translation type="unfinished"/>
+        <translation>铂重量</translation>
     </message>
     <message>
         <source>Platinum price</source>
