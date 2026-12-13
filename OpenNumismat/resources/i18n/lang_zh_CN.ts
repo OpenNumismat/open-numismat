@@ -3568,7 +3568,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Count biddings: %d</source>
-        <translation type="unfinished"/>
+        <translation>竞价数量：%d</translation>
     </message>
     <message>
         <source>Count missing: %d</source>
