@@ -3719,7 +3719,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Remove all</source>
-        <translation type="unfinished"/>
+        <translation>全部移除</translation>
     </message>
     <message>
         <source>Rename...</source>
