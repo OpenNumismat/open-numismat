@@ -2500,7 +2500,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Large</source>
-        <translation type="unfinished"/>
+        <translation>大尺寸</translation>
     </message>
     <message>
         <source>Huge</source>
