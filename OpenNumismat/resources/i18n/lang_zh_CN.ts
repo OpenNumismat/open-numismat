@@ -3338,7 +3338,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Stacked bar</source>
-        <translation type="unfinished"/>
+        <translation>堆叠条形图</translation>
     </message>
     <message>
         <source>Progress</source>
