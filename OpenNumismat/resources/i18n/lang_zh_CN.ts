@@ -3439,7 +3439,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Total paid</source>
-        <translation type="unfinished"/>
+        <translation>实付总额</translation>
     </message>
     <message>
         <source>Weight</source>
