@@ -3390,7 +3390,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Status changing</source>
-        <translation type="unfinished"/>
+        <translation>状态变更</translation>
     </message>
     <message>
         <source>Region:</source>
