@@ -2347,7 +2347,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Failed to clear cache</source>
-        <translation type="unfinished"/>
+        <translation>清除缓存失败</translation>
     </message>
 </context>
 <context>
