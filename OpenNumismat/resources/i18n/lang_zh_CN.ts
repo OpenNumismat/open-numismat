@@ -3621,7 +3621,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Gold coins</source>
-        <translation type="unfinished"/>
+        <translation>金币</translation>
     </message>
     <message>
         <source>Gold weight</source>
