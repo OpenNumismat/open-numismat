@@ -2365,7 +2365,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Hide</source>
-        <translation type="unfinished"/>
+        <translation>隐藏</translation>
     </message>
     <message>
         <source>Adjust size</source>
