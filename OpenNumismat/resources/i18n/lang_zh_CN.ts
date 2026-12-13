@@ -2919,7 +2919,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Save as PDF file</source>
-        <translation type="unfinished"/>
+        <translation>保存为 PDF 文件</translation>
     </message>
     <message>
         <source>Word documents (*.doc)</source>
