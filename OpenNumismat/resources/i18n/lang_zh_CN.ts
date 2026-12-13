@@ -1831,7 +1831,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>Burma</source>
-        <translation type="unfinished"/>
+        <translation>缅甸</translation>
     </message>
     <message>
         <source>Myanmar</source>
