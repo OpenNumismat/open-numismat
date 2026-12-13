@@ -3355,11 +3355,11 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Month</source>
-        <translation type="unfinished"/>
+        <translation>月</translation>
     </message>
     <message>
         <source>Week</source>
-        <translation type="unfinished"/>
+        <translation>周</translation>
     </message>
     <message>
         <source>Day</source>
