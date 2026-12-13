@@ -1716,7 +1716,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>Search by image</source>
-        <translation type="unfinished"/>
+        <translation>以图搜图</translation>
     </message>
 </context>
 <context>
