@@ -3641,11 +3641,11 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Silver price</source>
-        <translation type="unfinished"/>
+        <translation>银价格</translation>
     </message>
     <message>
         <source>Platinum coins</source>
-        <translation type="unfinished"/>
+        <translation>铂币</translation>
     </message>
     <message>
         <source>Platinum weight</source>
