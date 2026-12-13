@@ -2935,7 +2935,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Report saving</source>
-        <translation type="unfinished"/>
+        <translation>报告保存中</translation>
     </message>
     <message>
         <source>Report saved as %s</source>
