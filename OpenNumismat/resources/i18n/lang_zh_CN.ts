@@ -3255,7 +3255,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>High Contrast</source>
-        <translation type="unfinished"/>
+        <translation>高对比度</translation>
     </message>
     <message>
         <source>Blue Icy</source>
