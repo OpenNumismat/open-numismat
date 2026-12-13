@@ -1877,7 +1877,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>PNG image (*.png)</source>
-        <translation type="unfinished"/>
+        <translation>PNG 图片（*.png）</translation>
     </message>
 </context>
 <context>
