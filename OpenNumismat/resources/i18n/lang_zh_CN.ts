@@ -1454,7 +1454,7 @@ and try again.</source>
     <name>EditCoinDialog</name>
     <message>
         <source>Multi edit</source>
-        <translation type="unfinished"/>
+        <translation>批量编辑</translation>
     </message>
     <message>
         <source>New</source>
