@@ -3892,7 +3892,9 @@ Add a new one first.</source>
         <source>Something went wrong when updating. Please restart
 
 %s</source>
-        <translation type="unfinished"/>
+        <translation>更新时出错，请重启
+
+%s</translation>
     </message>
 </context>
 <context>
