@@ -2292,7 +2292,7 @@ drag-n-drop to add an image)</source>
     <name>ImportSettingsPage</name>
     <message>
         <source>Use Colnect proxy for get images</source>
-        <translation type="unfinished"/>
+        <translation>使用 Colnect 代理获取图片</translation>
     </message>
     <message>
         <source>Secret</source>
