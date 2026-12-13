@@ -428,7 +428,8 @@ Please update OpenNumismat</source>
     <message>
         <source>Can't attach reference:
 %s</source>
-        <translation type="unfinished"/>
+        <translation>无法附加参考资料：
+%s</translation>
     </message>
     <message>
         <source>Save reference as</source>
