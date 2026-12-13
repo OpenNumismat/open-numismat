@@ -3596,7 +3596,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Total (paid - earned): %s</source>
-        <translation type="unfinished"/>
+        <translation>合计（购入－收益）：%s</translation>
     </message>
     <message>
         <source>First purchase: %s</source>
