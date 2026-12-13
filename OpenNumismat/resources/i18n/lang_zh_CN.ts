@@ -1660,7 +1660,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>(Images)</source>
-        <translation type="unfinished"/>
+        <translation>（图片）</translation>
     </message>
     <message>
         <source>(Text)</source>
