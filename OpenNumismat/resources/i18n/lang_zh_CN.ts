@@ -2722,7 +2722,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Check for updates</source>
-        <translation type="unfinished"/>
+        <translation>检查更新</translation>
     </message>
     <message>
         <source>About %s</source>
