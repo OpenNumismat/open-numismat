@@ -3739,7 +3739,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Clear all filters</source>
-        <translation type="unfinished"/>
+        <translation>清除全部筛选条件</translation>
     </message>
     <message>
         <source>Clear sort order</source>
