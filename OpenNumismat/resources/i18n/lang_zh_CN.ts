@@ -2259,7 +2259,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Field 2: %s</source>
-        <translation type="unfinished"/>
+        <translation>字段 2：%s</translation>
     </message>
     <message>
         <source>Defect: %s</source>
