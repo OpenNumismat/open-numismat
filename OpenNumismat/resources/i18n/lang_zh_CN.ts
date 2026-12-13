@@ -2255,7 +2255,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Field 1: %s</source>
-        <translation type="unfinished"/>
+        <translation>字段 1：%s</translation>
     </message>
     <message>
         <source>Field 2: %s</source>
