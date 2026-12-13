@@ -3677,7 +3677,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>gram</source>
-        <translation type="unfinished"/>
+        <translation>克</translation>
     </message>
     <message>
         <source>as of %s</source>
