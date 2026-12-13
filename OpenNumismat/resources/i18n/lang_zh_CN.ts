@@ -3276,7 +3276,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Left</source>
-        <translation type="unfinished"/>
+        <translation>左</translation>
     </message>
     <message>
         <source>Legend position</source>
