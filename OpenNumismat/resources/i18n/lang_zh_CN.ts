@@ -2491,7 +2491,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Use built-in image viewer</source>
-        <translation type="unfinished"/>
+        <translation>使用内置图片查看器</translation>
     </message>
     <message>
         <source>Get metal prices from Finance Service with currency:</source>
