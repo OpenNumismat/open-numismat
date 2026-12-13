@@ -2452,7 +2452,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Send error info to author</source>
-        <translation type="unfinished"/>
+        <translation>向开发者发送错误信息</translation>
     </message>
     <message>
         <source>Automatically check for updates</source>
