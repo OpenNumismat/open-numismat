@@ -2892,7 +2892,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Change password</source>
-        <translation type="unfinished"/>
+        <translation>更改密码</translation>
     </message>
     <message>
         <source>The new password and confirmation password must match</source>
