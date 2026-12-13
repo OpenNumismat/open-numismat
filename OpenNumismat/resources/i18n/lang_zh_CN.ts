@@ -3362,7 +3362,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Additional field:</source>
-        <translation type="unfinished"/>
+        <translation>附加字段：</translation>
     </message>
     <message>
         <source>Sum per:</source>
