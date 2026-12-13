@@ -2448,7 +2448,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Backup folder</source>
-        <translation type="unfinished"/>
+        <translation>备份文件夹</translation>
     </message>
     <message>
         <source>Send error info to author</source>
