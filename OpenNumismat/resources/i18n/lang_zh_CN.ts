@@ -2579,7 +2579,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Info panel</source>
-        <translation type="unfinished"/>
+        <translation>信息面板</translation>
     </message>
     <message>
         <source>Statistics</source>
