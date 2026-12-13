@@ -3275,7 +3275,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Use BLAF palette</source>
-        <translation type="unfinished"/>
+        <translation>使用 BLAF 调色板</translation>
     </message>
     <message>
         <source>Show legend (Pie)</source>
