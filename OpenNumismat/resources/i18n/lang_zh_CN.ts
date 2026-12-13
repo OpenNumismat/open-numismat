@@ -2755,7 +2755,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Before importing you should export existing collection from uCoin.net to Comma-Separated (CSV) format.</source>
-        <translation type="unfinished"/>
+        <translation>导入前，请先在 uCoin.net 把现有藏品导出为逗号分隔（CSV）格式。</translation>
     </message>
     <message>
         <source>Before importing you should export existing collection from uCoin.net to Microsoft Excel (XLS) or Comma-Separated (CSV) format.</source>
