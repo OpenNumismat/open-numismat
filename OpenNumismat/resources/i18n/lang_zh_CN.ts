@@ -2923,7 +2923,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Word documents (*.doc)</source>
-        <translation type="unfinished"/>
+        <translation>Word 文档 (*.doc)</translation>
     </message>
     <message>
         <source>Web page (*.htm *.html)</source>
