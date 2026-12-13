@@ -2369,7 +2369,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Adjust size</source>
-        <translation type="unfinished"/>
+        <translation>调整大小</translation>
     </message>
     <message>
         <source>Edit...</source>
