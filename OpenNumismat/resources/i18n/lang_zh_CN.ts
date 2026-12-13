@@ -1486,7 +1486,7 @@ and try again.</source>
     </message>
     <message>
         <source>Sale price is less than total revenue price. Save?</source>
-        <translation type="unfinished"/>
+        <translation>售价低于总收入，是否保存？</translation>
     </message>
     <message>
         <source>Title not set. Save without title?</source>
