@@ -2739,7 +2739,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Select file</source>
-        <translation type="unfinished"/>
+        <translation>选择文件</translation>
     </message>
     <message>
         <source>Importing</source>
@@ -3914,7 +3914,7 @@ Add a new one first.</source>
     </message>
     <message>
         <source>Select file</source>
-        <translation type="unfinished"/>
+        <translation>选择文件</translation>
     </message>
 </context>
 <context>
