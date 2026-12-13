@@ -2810,7 +2810,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Tags...</source>
-        <translation type="unfinished"/>
+        <translation>标签…</translation>
     </message>
     <message>
         <source>Search by image...</source>
