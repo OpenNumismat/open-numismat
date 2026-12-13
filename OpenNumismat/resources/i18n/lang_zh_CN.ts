@@ -1501,7 +1501,7 @@ and try again.</source>
     <name>EditTagsTreeWidget</name>
     <message>
         <source>New tag</source>
-        <translation type="unfinished"/>
+        <translation>新建标签</translation>
     </message>
     <message>
         <source>New subtag</source>
@@ -3804,7 +3804,7 @@ Add a new one first.</source>
     </message>
     <message>
         <source>New tag</source>
-        <translation type="unfinished"/>
+        <translation>新建标签</translation>
     </message>
     <message>
         <source>Rename</source>
