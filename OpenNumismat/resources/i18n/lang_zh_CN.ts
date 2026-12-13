@@ -1541,7 +1541,7 @@ and try again.</source>
     </message>
     <message>
         <source>Clear icon</source>
-        <translation type="unfinished"/>
+        <translation>清除图标</translation>
     </message>
     <message>
         <source>Open File</source>
@@ -2426,7 +2426,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Clear icon</source>
-        <translation type="unfinished"/>
+        <translation>清除图标</translation>
     </message>
     <message>
         <source>Open File</source>
