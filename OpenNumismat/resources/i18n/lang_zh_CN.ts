@@ -1168,7 +1168,7 @@ The application will need to restart now.</source>
     </message>
     <message>
         <source>Use your own &lt;a href=&apos;https://opennumismat.github.io/open-numismat/manual.html#sec8_4&apos;&gt;CAPI keys&lt;/a&gt; for extend limits.</source>
-        <translation type="unfinished"/>
+        <translation>使用你自己的 &lt;a href=&apos;https://opennumismat.github.io/open-numismat/manual.html#sec8_4&apos;&gt;CAPI 密钥&lt;/a&gt;以放宽限额。</translation>
     </message>
     <message>
         <source>Daily request limit reached</source>
