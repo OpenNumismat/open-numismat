@@ -450,7 +450,8 @@ Please update OpenNumismat</source>
     <message>
         <source>Can't detach reference:
 %s</source>
-        <translation type="unfinished"/>
+        <translation>无法解除参考资料关联：
+%s</translation>
     </message>
     <message>
         <source>Create reference</source>
