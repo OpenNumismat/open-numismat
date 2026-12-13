@@ -2911,7 +2911,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Save as MS Word document</source>
-        <translation type="unfinished"/>
+        <translation>保存为 MS Word 文档</translation>
     </message>
     <message>
         <source>Save as HTML files</source>
