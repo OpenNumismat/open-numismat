@@ -3633,7 +3633,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Silver coins</source>
-        <translation type="unfinished"/>
+        <translation>银币</translation>
     </message>
     <message>
         <source>Silver weight</source>
