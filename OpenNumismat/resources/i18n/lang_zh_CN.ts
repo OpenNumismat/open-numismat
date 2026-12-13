@@ -224,7 +224,8 @@
     <message>
         <source>Default sort order changed.
 Changing item position avalaible only on default sort order. Clear sort order now?</source>
-        <translation type="unfinished"/>
+        <translation>默认排序顺序已更改。
+仅在默认排序顺序下才可以调整项目位置。是否立即清除当前排序？</translation>
     </message>
     <message>
         <source>%d/%d records</source>
