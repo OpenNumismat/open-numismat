@@ -3509,7 +3509,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>[All]</source>
-        <translation type="unfinished"/>
+        <translation>[全部]</translation>
     </message>
     <message>
         <source>Total count: %d</source>
