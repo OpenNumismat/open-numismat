@@ -3307,7 +3307,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Continuous time scale (Progress)</source>
-        <translation type="unfinished"/>
+        <translation>连续时间轴（进度图）</translation>
     </message>
     <message>
         <source>Background remover AI model</source>
@@ -3334,7 +3334,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Pie</source>
-        <translation type="unfinished"/>
+        <translation>饼图</translation>
     </message>
     <message>
         <source>Stacked bar</source>
