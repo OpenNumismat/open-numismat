@@ -2393,7 +2393,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Filter in</source>
-        <translation type="unfinished"/>
+        <translation>保留选中项</translation>
     </message>
     <message>
         <source>Move up</source>
