@@ -2571,7 +2571,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Card view</source>
-        <translation type="unfinished"/>
+        <translation>卡片视图</translation>
     </message>
     <message>
         <source>Change view</source>
