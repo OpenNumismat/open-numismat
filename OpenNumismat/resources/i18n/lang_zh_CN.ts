@@ -3338,7 +3338,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Progress</source>
-        <translation type="unfinished"/>
+        <translation>进度</translation>
     </message>
     <message>
         <source>Area</source>
