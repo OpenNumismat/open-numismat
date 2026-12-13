@@ -2667,7 +2667,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Record</source>
-        <translation type="unfinished"/>
+        <translation>记录</translation>
     </message>
     <message>
         <source>Details</source>
