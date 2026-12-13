@@ -3272,7 +3272,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Bottom</source>
-        <translation type="unfinished"/>
+        <translation>底</translation>
     </message>
     <message>
         <source>Left</source>
