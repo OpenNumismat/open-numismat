@@ -1490,7 +1490,7 @@ and try again.</source>
     </message>
     <message>
         <source>Title not set. Save without title?</source>
-        <translation type="unfinished"/>
+        <translation>未设置标题，是否无标题保存？</translation>
     </message>
     <message>
         <source>Similar record already exists. Save?</source>
