@@ -3576,7 +3576,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>(commission %d%%)</source>
-        <translation type="unfinished"/>
+        <translation>（佣金 %d%%）</translation>
     </message>
     <message>
         <source>Paid: %s</source>
