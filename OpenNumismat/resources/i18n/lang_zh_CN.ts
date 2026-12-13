@@ -1509,7 +1509,7 @@ and try again.</source>
     </message>
     <message>
         <source>Rename</source>
-        <translation type="unfinished"/>
+        <translation>重命名</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -1638,7 +1638,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>Rename</source>
-        <translation type="unfinished"/>
+        <translation>重命名</translation>
     </message>
     <message>
         <source>Revert to default</source>
@@ -3808,7 +3808,7 @@ Add a new one first.</source>
     </message>
     <message>
         <source>Rename</source>
-        <translation type="unfinished"/>
+        <translation>重命名</translation>
     </message>
     <message>
         <source>Delete</source>
