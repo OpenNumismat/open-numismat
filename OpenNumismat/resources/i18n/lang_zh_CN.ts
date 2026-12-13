@@ -2880,7 +2880,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Current password</source>
-        <translation type="unfinished"/>
+        <translation>当前密码</translation>
     </message>
     <message>
         <source>New password</source>
