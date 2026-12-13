@@ -2884,11 +2884,11 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>New password</source>
-        <translation type="unfinished"/>
+        <translation>更新密码</translation>
     </message>
     <message>
         <source>Confirm password</source>
-        <translation type="unfinished"/>
+        <translation>确认密码</translation>
     </message>
     <message>
         <source>Change password</source>
