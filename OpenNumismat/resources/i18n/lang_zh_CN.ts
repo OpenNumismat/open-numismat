@@ -295,7 +295,7 @@ Close the file and try again.</source>
     </message>
     <message>
         <source>Are you sure to remove a %d coin(s)?</source>
-        <translation type="unfinished"/>
+        <translation>确定要删除 %d （枚）硬币吗？</translation>
     </message>
 </context>
 <context>
