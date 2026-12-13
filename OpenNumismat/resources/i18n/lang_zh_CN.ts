@@ -3751,7 +3751,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Customize tree...</source>
-        <translation type="unfinished"/>
+        <translation>自定义树形结构…</translation>
     </message>
     <message>
         <source> (clone)</source>
@@ -3873,7 +3873,7 @@ Add a new one first.</source>
     </message>
     <message>
         <source>Customize tree...</source>
-        <translation type="unfinished"/>
+        <translation>自定义树形结构…</translation>
     </message>
     <message>
         <source>Multi edit...</source>
