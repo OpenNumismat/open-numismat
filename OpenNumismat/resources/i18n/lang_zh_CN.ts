@@ -3760,7 +3760,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Remove page</source>
-        <translation type="unfinished"/>
+        <translation>移除页面</translation>
     </message>
     <message>
         <source>Can't close latest opened list.
