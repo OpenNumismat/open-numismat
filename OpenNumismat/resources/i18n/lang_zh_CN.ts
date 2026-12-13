@@ -499,7 +499,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Backup saved as %s</source>
-        <translation type="unfinished"/>
+        <translation>备份已保存为 %s</translation>
     </message>
     <message>
         <source>Check collection</source>
