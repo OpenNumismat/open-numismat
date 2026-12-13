@@ -1925,7 +1925,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>Multi edit...</source>
-        <translation type="unfinished"/>
+        <translation>批量编辑...</translation>
     </message>
     <message>
         <source>Move up</source>
@@ -2386,7 +2386,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Multi edit...</source>
-        <translation type="unfinished"/>
+        <translation>批量编辑...</translation>
     </message>
     <message>
         <source>Filter in</source>
@@ -3858,7 +3858,7 @@ Add a new one first.</source>
     </message>
     <message>
         <source>Multi edit...</source>
-        <translation type="unfinished"/>
+        <translation>批量编辑...</translation>
     </message>
 </context>
 <context>
