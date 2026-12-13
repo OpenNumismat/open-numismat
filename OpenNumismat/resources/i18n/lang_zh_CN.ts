@@ -3239,7 +3239,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Blue Cerulean</source>
-        <translation type="unfinished"/>
+        <translation>蔚蓝色</translation>
     </message>
     <message>
         <source>Dark</source>
