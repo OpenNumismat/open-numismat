@@ -3860,7 +3860,7 @@ Add a new one first.</source>
     </message>
     <message>
         <source>(Untagged)</source>
-        <translation type="unfinished"/>
+        <translation>（无标签）</translation>
     </message>
 </context>
 <context>
