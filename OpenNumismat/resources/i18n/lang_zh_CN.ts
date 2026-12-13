@@ -2278,14 +2278,14 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Common series</source>
-        <translation type="unfinished"/>
+        <translation>普通系列</translation>
     </message>
 </context>
 <context>
     <name>ImportExcel</name>
     <message>
         <source>&lt;Ignore&gt;</source>
-        <translation type="unfinished"/>
+        <translation>&lt;Ignore&gt;</translation>
     </message>
 </context>
 <context>
