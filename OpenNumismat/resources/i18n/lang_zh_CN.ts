@@ -2751,7 +2751,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Before importing you should export existing collection from Collection Studio to XML Table (choose Collection Studio menu Tools &gt; Export...).</source>
-        <translation type="unfinished"/>
+        <translation>导入前，你需要先在 Collection Studio 中将现有藏品导出为 XML 表格（在 Collection Studio 菜单选择 工具 &gt; 导出……）。</translation>
     </message>
     <message>
         <source>Before importing you should export existing collection from uCoin.net to Comma-Separated (CSV) format.</source>
