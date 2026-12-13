@@ -1537,7 +1537,7 @@ and try again.</source>
     </message>
     <message>
         <source>Paste icon</source>
-        <translation type="unfinished"/>
+        <translation>粘贴图标</translation>
     </message>
     <message>
         <source>Clear icon</source>
@@ -2422,7 +2422,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Paste icon</source>
-        <translation type="unfinished"/>
+        <translation>粘贴图标</translation>
     </message>
     <message>
         <source>Clear icon</source>
