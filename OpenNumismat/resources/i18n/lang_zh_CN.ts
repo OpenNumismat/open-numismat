@@ -3572,7 +3572,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Count missing: %d</source>
-        <translation type="unfinished"/>
+        <translation>缺藏数量：%d</translation>
     </message>
     <message>
         <source>(commission %d%%)</source>
