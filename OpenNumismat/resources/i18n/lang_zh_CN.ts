@@ -2312,7 +2312,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>English language</source>
-        <translation type="unfinished"/>
+        <translation>英语</translation>
     </message>
     <message>
         <source>Split denomination</source>
