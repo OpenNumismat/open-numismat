@@ -2599,7 +2599,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Sort by drag-n-drop mode</source>
-        <translation type="unfinished"/>
+        <translation>拖拽排序模式</translation>
     </message>
     <message>
         <source>E&amp;xit</source>
