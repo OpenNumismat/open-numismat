@@ -3431,7 +3431,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Precious price</source>
-        <translation type="unfinished"/>
+        <translation>贵金属价格</translation>
     </message>
     <message>
         <source>Total price</source>
