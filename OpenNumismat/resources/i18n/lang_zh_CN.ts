@@ -1612,7 +1612,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>Counterparty</source>
-        <translation type="unfinished"/>
+        <translation>交易对手</translation>
     </message>
     <message>
         <source>Info</source>
