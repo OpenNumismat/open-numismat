@@ -554,7 +554,8 @@ Close the file and try again.</source>
     <message>
         <source>Collection %s in old format.
 (Try to open it before merging.)</source>
-        <translation type="unfinished"/>
+        <translation>藏品库 %s 为旧格式。
+（合并前请先尝试打开它。）</translation>
     </message>
     <message>
         <source>Inserted %d coins, updated %d coins.
