@@ -2619,7 +2619,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Vacuum</source>
-        <translation type="unfinished"/>
+        <translation>整理数据库</translation>
     </message>
     <message>
         <source>Description</source>
