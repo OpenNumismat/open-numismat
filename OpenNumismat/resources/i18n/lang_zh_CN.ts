@@ -3419,7 +3419,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Pay date</source>
-        <translation type="unfinished"/>
+        <translation>付款日期</translation>
     </message>
     <message>
         <source>Sale date</source>
