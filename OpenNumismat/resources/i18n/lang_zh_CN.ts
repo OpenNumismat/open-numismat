@@ -2274,7 +2274,7 @@ drag-n-drop to add an image)</source>
     <name>ImportCoinSnap</name>
     <message>
         <source>No mint mark</source>
-        <translation type="unfinished"/>
+        <translation>无造币厂标记</translation>
     </message>
     <message>
         <source>Common series</source>
