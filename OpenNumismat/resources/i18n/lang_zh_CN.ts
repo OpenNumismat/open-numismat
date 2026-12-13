@@ -117,7 +117,7 @@
     </message>
     <message>
         <source>All images of objects produced on or before 1925 are in the &lt;a href=&quot;https://creativecommons.org/choose/mark/&quot;&gt;Public Domain&lt;/a&gt;. Others are available for Non-Commercial purposes. &lt;a href=&quot;https://numismatics.org/collections/photography-permissions/&quot;&gt;Policy&lt;/a&gt;.</source>
-        <translation type="unfinished"/>
+        <translation>所有 1925 年及以前制作藏品的图片均属于&lt;a href=&quot;https://creativecommons.org/choose/mark/&quot;&gt;公有领域&lt;/a&gt;。其余图片可用于非商业用途。详见&lt;a href=&quot;https://numismatics.org/collections/photography-permissions/&quot;&gt;政策说明&lt;/a&gt;。</translation>
     </message>
     <message>
         <source>Inserting records</source>
