@@ -1723,7 +1723,7 @@ Do you want to send an error message to the author?</source>
     <name>FormDetailsTabWidget</name>
     <message>
         <source>Generate</source>
-        <translation type="unfinished"/>
+        <translation>生成</translation>
     </message>
     <message>
         <source>Israel</source>
