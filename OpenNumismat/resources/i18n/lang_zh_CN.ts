@@ -3784,7 +3784,8 @@ Please update OpenNumismat</source>
     <message>
         <source>Can't close latest opened list.
 Add a new one first.</source>
-        <translation type="unfinished"/>
+        <translation>无法关闭最后打开的列表。
+请先新建一个列表。</translation>
     </message>
     <message>
         <source>Can't remove latest opened page.
