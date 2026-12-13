@@ -3426,11 +3426,11 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Zoom In (25%)</source>
-        <translation type="unfinished"/>
+        <translation>放大（25%）</translation>
     </message>
     <message>
         <source>Zoom Out (25%)</source>
-        <translation type="unfinished"/>
+        <translation>缩小（ 25%）</translation>
     </message>
     <message>
         <source>Pay date</source>
