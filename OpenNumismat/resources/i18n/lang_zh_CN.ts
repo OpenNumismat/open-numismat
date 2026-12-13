@@ -2826,7 +2826,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Tools</source>
-        <translation type="unfinished"/>
+        <translation>工具栏</translation>
     </message>
 </context>
 <context>
