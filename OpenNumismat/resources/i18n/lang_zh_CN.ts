@@ -2331,7 +2331,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Client ID</source>
-        <translation type="unfinished"/>
+        <translation>客户端 ID</translation>
     </message>
     <message>
         <source>Price currency</source>
