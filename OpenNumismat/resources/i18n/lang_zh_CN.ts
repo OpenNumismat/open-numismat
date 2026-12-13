@@ -2847,14 +2847,14 @@ drag-n-drop to add an image)</source>
     <name>OldPCGSBarcodeDialog</name>
     <message>
         <source>PCGS barcode parser</source>
-        <translation type="unfinished"/>
+        <translation>PCGS 条码解析器</translation>
     </message>
 </context>
 <context>
     <name>PCGSBarcodeDialog</name>
     <message>
         <source>PCGS barcode parser</source>
-        <translation type="unfinished"/>
+        <translation>PCGS 条码解析器</translation>
     </message>
 </context>
 <context>
