@@ -2548,7 +2548,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Color scheme</source>
-        <translation type="unfinished"/>
+        <translation>配色方案</translation>
     </message>
     <message>
         <source>Transparent</source>
