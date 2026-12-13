@@ -1642,7 +1642,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>Revert to default</source>
-        <translation type="unfinished"/>
+        <translation>恢复默认值</translation>
     </message>
     <message>
         <source>Global enabled fields:</source>
