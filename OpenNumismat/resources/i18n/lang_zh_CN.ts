@@ -3231,7 +3231,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Chart settings</source>
-        <translation type="unfinished"/>
+        <translation>图表设置</translation>
     </message>
     <message>
         <source>Light</source>
