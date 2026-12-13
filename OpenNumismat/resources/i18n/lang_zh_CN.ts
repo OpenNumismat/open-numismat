@@ -3637,7 +3637,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Silver weight</source>
-        <translation type="unfinished"/>
+        <translation>银重量</translation>
     </message>
     <message>
         <source>Silver price</source>
