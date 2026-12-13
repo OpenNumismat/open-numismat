@@ -532,7 +532,8 @@ Please update OpenNumismat</source>
     <message>
         <source>Export to %s completed
 Images saved to %s</source>
-        <translation type="unfinished"/>
+        <translation>已导出至 %s
+图片保存到 %s</translation>
     </message>
     <message>
         <source>File is open in another program or permission required.
