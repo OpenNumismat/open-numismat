@@ -1085,7 +1085,7 @@ The application will need to restart now.</source>
     </message>
     <message>
         <source>Image quality, %</source>
-        <translation type="unfinished"/>
+        <translation>图片质量，%</translation>
     </message>
     <message>
         <source>Preview image height</source>
