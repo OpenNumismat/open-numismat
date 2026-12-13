@@ -2492,7 +2492,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Style</source>
-        <translation type="unfinished"/>
+        <translation>样式</translation>
     </message>
     <message>
         <source>Normal</source>
