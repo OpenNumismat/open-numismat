@@ -3536,7 +3536,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Count owned: %d</source>
-        <translation type="unfinished"/>
+        <translation>持有数量：%d</translation>
     </message>
     <message>
         <source>Count owned: %d/%d</source>
