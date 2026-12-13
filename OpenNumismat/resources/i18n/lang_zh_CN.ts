@@ -2915,7 +2915,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Save as HTML files</source>
-        <translation type="unfinished"/>
+        <translation>保存为 HTML 文件</translation>
     </message>
     <message>
         <source>Save as PDF file</source>
