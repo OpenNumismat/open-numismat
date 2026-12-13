@@ -2240,7 +2240,7 @@ drag-n-drop to add an image)</source>
     <name>ImportCoinManage</name>
     <message>
         <source>Select directory with images</source>
-        <translation type="unfinished"/>
+        <translation>选择图片所在目录</translation>
     </message>
     <message>
         <source>Select directory with pre-defined images</source>
