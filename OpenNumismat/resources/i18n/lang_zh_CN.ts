@@ -3625,11 +3625,11 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Gold weight</source>
-        <translation type="unfinished"/>
+        <translation>金重量</translation>
     </message>
     <message>
         <source>Gold price</source>
-        <translation type="unfinished"/>
+        <translation>金价格</translation>
     </message>
     <message>
         <source>Silver coins</source>
