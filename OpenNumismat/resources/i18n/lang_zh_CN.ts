@@ -3303,7 +3303,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Nice years (Area)</source>
-        <translation type="unfinished"/>
+        <translation>规整年份（面积图）</translation>
     </message>
     <message>
         <source>Continuous time scale (Progress)</source>
