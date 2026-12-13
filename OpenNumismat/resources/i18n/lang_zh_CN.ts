@@ -491,7 +491,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Can&apos;t make a collection backup at %s</source>
-        <translation type="unfinished"/>
+        <translation>无法在 %s 位置创建藏品库备份</translation>
     </message>
     <message>
         <source>Backup</source>
