@@ -2316,7 +2316,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Split denomination</source>
-        <translation type="unfinished"/>
+        <translation>拆分面值</translation>
     </message>
     <message>
         <source>Trim ID in title</source>
