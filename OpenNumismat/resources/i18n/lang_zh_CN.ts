@@ -3600,7 +3600,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>First purchase: %s</source>
-        <translation type="unfinished"/>
+        <translation>首次购入：%s</translation>
     </message>
     <message>
         <source>Unc</source>
