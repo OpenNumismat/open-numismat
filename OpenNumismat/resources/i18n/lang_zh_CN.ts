@@ -2618,7 +2618,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>&amp;New...</source>
-        <translation type="unfinished"/>
+        <translation>&amp;新建...</translation>
     </message>
     <message>
         <source>&amp;Open...</source>
@@ -3703,7 +3703,7 @@ Please update OpenNumismat</source>
     <name>TabView</name>
     <message>
         <source>&amp;New...</source>
-        <translation type="unfinished"/>
+        <translation>&amp;新建...</translation>
     </message>
     <message>
         <source>Clone</source>
