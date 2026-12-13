@@ -3255,7 +3255,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Blue Icy</source>
-        <translation type="unfinished"/>
+        <translation>冰蓝风格</translation>
     </message>
     <message>
         <source>Qt</source>
