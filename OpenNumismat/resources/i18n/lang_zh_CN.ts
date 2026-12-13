@@ -3279,7 +3279,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Show legend (Pie)</source>
-        <translation type="unfinished"/>
+        <translation>显示图例（饼图）</translation>
     </message>
     <message>
         <source>Top</source>
