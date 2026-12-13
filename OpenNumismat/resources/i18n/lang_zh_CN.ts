@@ -1843,7 +1843,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>Available format 12.5 or 10%</source>
-        <translation type="unfinished"/>
+        <translation>可用格式：12.5 或 10%</translation>
     </message>
     <message>
         <source>Edit...</source>
