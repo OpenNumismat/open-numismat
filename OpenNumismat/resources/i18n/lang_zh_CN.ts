@@ -377,7 +377,7 @@ Close the file and try again.</source>
     </message>
     <message>
         <source>Can&apos;t open collection %s</source>
-        <translation type="unfinished"/>
+        <translation>无法打开藏品库 %s</translation>
     </message>
     <message>
         <source>Collection %s not exists</source>
