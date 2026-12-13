@@ -3418,7 +3418,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Save chart</source>
-        <translation type="unfinished"/>
+        <translation>保存图表</translation>
     </message>
     <message>
         <source>Settings</source>
