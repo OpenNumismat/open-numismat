@@ -3386,7 +3386,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Items:</source>
-        <translation type="unfinished"/>
+        <translation>条目：</translation>
     </message>
     <message>
         <source>Status changing</source>
