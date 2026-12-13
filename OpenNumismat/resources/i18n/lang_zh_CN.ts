@@ -3795,7 +3795,7 @@ Add a new one first.</source>
     </message>
     <message>
         <source>Remove the page &apos;%s&apos; permanently?</source>
-        <translation type="unfinished"/>
+        <translation>是否永久移除页面 &apos;%s&apos;？</translation>
     </message>
     <message>
         <source>Remove pages</source>
