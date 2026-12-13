@@ -1556,7 +1556,7 @@ and try again.</source>
     </message>
     <message>
         <source>System error</source>
-        <translation type="unfinished"/>
+        <translation>系统错误</translation>
     </message>
     <message>
         <source>A system error occurred.
