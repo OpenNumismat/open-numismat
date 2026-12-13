@@ -3211,7 +3211,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Main</source>
-        <translation type="unfinished"/>
+        <translation>主要</translation>
     </message>
     <message>
         <source>Collection</source>
