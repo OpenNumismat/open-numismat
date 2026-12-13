@@ -3219,7 +3219,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Fields</source>
-        <translation type="unfinished"/>
+        <translation>字段</translation>
     </message>
     <message>
         <source>Ext. fields</source>
