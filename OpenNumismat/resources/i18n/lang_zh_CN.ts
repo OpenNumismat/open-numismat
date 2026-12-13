@@ -3748,7 +3748,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Enter list title</source>
-        <translation type="unfinished"/>
+        <translation>输入列表标题</translation>
     </message>
     <message>
         <source>Rename list</source>
