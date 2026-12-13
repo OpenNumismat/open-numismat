@@ -1653,7 +1653,7 @@ Do you want to send an error message to the author?</source>
     <name>FilterMenuButton</name>
     <message>
         <source>Filter items</source>
-        <translation type="unfinished"/>
+        <translation>筛选项目</translation>
     </message>
     <message>
         <source>(Images)</source>
