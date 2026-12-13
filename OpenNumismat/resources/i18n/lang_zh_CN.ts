@@ -2479,7 +2479,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Extra fast (dangerous)</source>
-        <translation type="unfinished"/>
+        <translation>极速模式（有风险）</translation>
     </message>
     <message>
         <source>Acceleration of storage</source>
