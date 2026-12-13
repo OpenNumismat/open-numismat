@@ -1646,7 +1646,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>Global enabled fields:</source>
-        <translation type="unfinished"/>
+        <translation>全局启用字段：</translation>
     </message>
 </context>
 <context>
