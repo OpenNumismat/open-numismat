@@ -2335,7 +2335,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Price currency</source>
-        <translation type="unfinished"/>
+        <translation>计价货币</translation>
     </message>
     <message>
         <source>Clear cache</source>
