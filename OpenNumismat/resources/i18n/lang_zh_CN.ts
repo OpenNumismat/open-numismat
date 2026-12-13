@@ -2931,7 +2931,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>PDF file (*.pdf)</source>
-        <translation type="unfinished"/>
+        <translation>PDF 文件 (*.pdf)</translation>
     </message>
     <message>
         <source>Report saving</source>
