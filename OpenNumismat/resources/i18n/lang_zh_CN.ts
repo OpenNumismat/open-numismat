@@ -2308,7 +2308,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Skip currency symbol</source>
-        <translation type="unfinished"/>
+        <translation>跳过货币符号</translation>
     </message>
     <message>
         <source>English language</source>
