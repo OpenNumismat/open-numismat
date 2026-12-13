@@ -3624,7 +3624,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Estimation wish: %d</source>
-        <translation type="unfinished"/>
+        <translation>愿望清单估值数量：%d</translation>
     </message>
     <message>
         <source>Count images: %d</source>
