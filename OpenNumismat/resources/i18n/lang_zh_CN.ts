@@ -1588,7 +1588,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>Total price</source>
-        <translation type="unfinished"/>
+        <translation>总价</translation>
     </message>
     <message>
         <source>Shipping</source>
@@ -3435,7 +3435,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Total price</source>
-        <translation type="unfinished"/>
+        <translation>总价</translation>
     </message>
     <message>
         <source>Total paid</source>
