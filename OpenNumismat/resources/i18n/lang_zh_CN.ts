@@ -229,7 +229,7 @@ Changing item position avalaible only on default sort order. Clear sort order no
     </message>
     <message>
         <source>%d/%d records</source>
-        <translation type="unfinished"/>
+        <translation>%d/%d 条记录</translation>
     </message>
     <message>
         <source>Report preview</source>
