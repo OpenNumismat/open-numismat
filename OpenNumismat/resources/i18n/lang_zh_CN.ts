@@ -1627,7 +1627,7 @@ Do you want to send an error message to the author?</source>
     <name>ExtFieldsSettingsPage</name>
     <message>
         <source>Use prices table</source>
-        <translation type="unfinished"/>
+        <translation>使用价格表</translation>
     </message>
 </context>
 <context>
