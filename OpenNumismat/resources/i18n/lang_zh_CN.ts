@@ -2646,7 +2646,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Synchronize...</source>
-        <translation type="unfinished"/>
+        <translation>同步…</translation>
     </message>
     <message>
         <source>Export</source>
