@@ -3524,7 +3524,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>[Selected]</source>
-        <translation type="unfinished"/>
+        <translation>[已选中]</translation>
     </message>
     <message>
         <source>[All]</source>
