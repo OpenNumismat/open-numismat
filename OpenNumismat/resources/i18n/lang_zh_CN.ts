@@ -381,7 +381,7 @@ Close the file and try again.</source>
     </message>
     <message>
         <source>Collection %s not exists</source>
-        <translation type="unfinished"/>
+        <translation>藏品库 %s 不存在</translation>
     </message>
     <message>
         <source>Collection %s in wrong format</source>
