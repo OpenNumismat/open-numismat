@@ -2683,7 +2683,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>List</source>
-        <translation type="unfinished"/>
+        <translation>列表</translation>
     </message>
     <message>
         <source>Reference</source>
