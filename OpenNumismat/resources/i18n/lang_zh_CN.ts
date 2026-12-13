@@ -2767,7 +2767,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Collections (*.db)</source>
-        <translation type="unfinished"/>
+        <translation>藏品库（*.db）</translation>
     </message>
     <message>
         <source>New collection</source>
