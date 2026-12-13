@@ -967,7 +967,7 @@ The application will need to restart now.</source>
     </message>
     <message>
         <source>Can&apos;t save data: %s</source>
-        <translation type="unfinished"/>
+        <translation>无法保存数据：%s</translation>
     </message>
     <message>
         <source>Filtering</source>
