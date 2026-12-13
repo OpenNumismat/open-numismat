@@ -2771,7 +2771,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>New collection</source>
-        <translation type="unfinished"/>
+        <translation>新建藏品库</translation>
     </message>
     <message>
         <source>Create new collection or open one of the existing</source>
