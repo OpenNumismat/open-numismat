@@ -1478,11 +1478,11 @@ and try again.</source>
     </message>
     <message>
         <source>Pay price is great than total paid price. Save?</source>
-        <translation type="unfinished"/>
+        <translation>付款金额大于实付总额，是否保存？</translation>
     </message>
     <message>
         <source>Total revenue price is negative. Save?</source>
-        <translation type="unfinished"/>
+        <translation>总收入为负数，是否保存？</translation>
     </message>
     <message>
         <source>Sale price is less than total revenue price. Save?</source>
