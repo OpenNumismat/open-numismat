@@ -1525,7 +1525,7 @@ and try again.</source>
     </message>
     <message>
         <source>Enter value</source>
-        <translation type="unfinished"/>
+        <translation>输入值</translation>
     </message>
     <message>
         <source>Change icon...</source>
@@ -2406,7 +2406,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Enter value</source>
-        <translation type="unfinished"/>
+        <translation>输入值</translation>
     </message>
     <message>
         <source>Add</source>
