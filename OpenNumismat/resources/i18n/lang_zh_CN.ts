@@ -3871,7 +3871,7 @@ Add a new one first.</source>
     </message>
     <message>
         <source>Add new coin...</source>
-        <translation type="unfinished"/>
+        <translation>添加新钱币…</translation>
     </message>
     <message>
         <source>Customize tree...</source>
