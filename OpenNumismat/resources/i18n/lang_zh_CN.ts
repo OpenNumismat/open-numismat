@@ -3223,7 +3223,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Ext. fields</source>
-        <translation type="unfinished"/>
+        <translation>扩展字段</translation>
     </message>
     <message>
         <source>Import</source>
