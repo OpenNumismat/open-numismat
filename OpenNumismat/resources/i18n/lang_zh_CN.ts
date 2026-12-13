@@ -1668,7 +1668,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>(Data)</source>
-        <translation type="unfinished"/>
+        <translation>（数据）</translation>
     </message>
     <message>
         <source>(Select all)</source>
