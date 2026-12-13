@@ -3661,11 +3661,11 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Palladium weight</source>
-        <translation type="unfinished"/>
+        <translation>钯重量</translation>
     </message>
     <message>
         <source>Palladium price</source>
-        <translation>钯金价格</translation>
+        <translation>钯价格</translation>
     </message>
     <message>
         <source>calculated for %d coins</source>
