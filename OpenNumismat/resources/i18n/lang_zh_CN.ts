@@ -3358,7 +3358,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Field:</source>
-        <translation type="unfinished"/>
+        <translation>字段：</translation>
     </message>
     <message>
         <source>Additional field:</source>
