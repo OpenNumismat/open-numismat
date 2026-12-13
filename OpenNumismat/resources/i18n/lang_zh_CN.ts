@@ -3905,7 +3905,7 @@ Add a new one first.</source>
     </message>
     <message>
         <source>Vacuum...</source>
-        <translation type="unfinished"/>
+        <translation>执行数据库清理…</translation>
     </message>
 </context>
 <context>
