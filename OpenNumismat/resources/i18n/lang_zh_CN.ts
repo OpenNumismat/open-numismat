@@ -1608,7 +1608,7 @@ Do you want to send an error message to the author?</source>
     </message>
     <message>
         <source>Lot number</source>
-        <translation type="unfinished"/>
+        <translation>拍品编号</translation>
     </message>
     <message>
         <source>Counterparty</source>
