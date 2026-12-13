@@ -3692,7 +3692,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>calculated for %d/%d coins</source>
-        <translation type="unfinished"/>
+        <translation>按 %d/%d 枚钱币计算</translation>
     </message>
     <message>
         <source>gram</source>
