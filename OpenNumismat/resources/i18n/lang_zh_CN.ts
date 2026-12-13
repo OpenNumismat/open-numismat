@@ -2567,7 +2567,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Icon view</source>
-        <translation type="unfinished"/>
+        <translation>图标视图</translation>
     </message>
     <message>
         <source>Card view</source>
