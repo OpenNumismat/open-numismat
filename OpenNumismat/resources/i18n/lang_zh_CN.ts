@@ -2483,7 +2483,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Acceleration of storage</source>
-        <translation type="unfinished"/>
+        <translation>存储加速</translation>
     </message>
     <message>
         <source>Default template</source>
