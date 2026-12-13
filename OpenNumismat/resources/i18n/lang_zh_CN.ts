@@ -3326,7 +3326,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Horizontal bar</source>
-        <translation type="unfinished"/>
+        <translation>横向条形图</translation>
     </message>
     <message>
         <source>Pie</source>
