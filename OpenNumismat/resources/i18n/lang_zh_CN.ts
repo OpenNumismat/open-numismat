@@ -2735,7 +2735,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>The application will need to restart to apply the new settings. Restart it now?</source>
-        <translation type="unfinished"/>
+        <translation>应用需要重启才能使新设置生效。是否立即重启？</translation>
     </message>
     <message>
         <source>Select file</source>
