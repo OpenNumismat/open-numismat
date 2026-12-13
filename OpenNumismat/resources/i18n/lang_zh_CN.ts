@@ -2679,7 +2679,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>View in browser</source>
-        <translation type="unfinished"/>
+        <translation>在浏览器中查看</translation>
     </message>
     <message>
         <source>List</source>
