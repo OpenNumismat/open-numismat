@@ -3121,7 +3121,8 @@ Created new one</source>
     <message>
         <source>Reference is a newer version.
 Please update OpenNumismat</source>
-        <translation type="unfinished"/>
+        <translation>参考资料版本更高。
+请更新 OpenNumismat。</translation>
     </message>
 </context>
 <context>
