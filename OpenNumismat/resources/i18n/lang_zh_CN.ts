@@ -460,7 +460,8 @@ Please update OpenNumismat</source>
     <message>
         <source>Can't create reference:
 %s</source>
-        <translation type="unfinished"/>
+        <translation>无法创建参考资料：
+%s</translation>
     </message>
     <message>
         <source>Can't clear attached reference:
@@ -3104,7 +3105,8 @@ Created new one</source>
     <message>
         <source>Can't create reference:
 %s</source>
-        <translation type="unfinished"/>
+        <translation>无法创建参考资料：
+%s</translation>
     </message>
     <message>
         <source>Reference is a newer version.
