@@ -2263,7 +2263,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Defect: %s</source>
-        <translation type="unfinished"/>
+        <translation>缺陷：%s</translation>
     </message>
 </context>
 <context>
