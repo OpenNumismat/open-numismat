@@ -38,7 +38,7 @@ else:
         data = json.load(file)
 
     file_title = filename[:-5]
-    lang = file_title.split('_')[-1]
+    lang = file_title.split('_')[1]
     translator = QTranslator(app)
     if translator.load(QLocale(lang), 'lang', '_', ':/i18n'):
         app.installTranslator(translator)

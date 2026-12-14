@@ -98,5 +98,6 @@
     <file alias="lang_sv.qm">i18n/lang_sv.qm</file>
     <file alias="lang_tr.qm">i18n/lang_tr.qm</file>
     <file alias="lang_uk.qm">i18n/lang_uk.qm</file>
+    <file alias="lang_zh.qm">i18n/lang_zh.qm</file>
 </qresource>
 </RCC>

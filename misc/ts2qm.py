@@ -13,3 +13,5 @@ for filename in os.listdir(i18n_path):
     _, file_extension = os.path.splitext(filename)
     if file_extension == ".ts" and filename != "lang.ts":
         os.system(' '.join([lrelease_path, os.path.join(dst_path, filename)]))
+        if filename == "lang_zh_CN.ts":
+            os.replace(os.path.join(dst_path, "lang_zh_CN.qm"), os.path.join(dst_path, "lang_zh.qm"))

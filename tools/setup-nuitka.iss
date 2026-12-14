@@ -115,6 +115,7 @@ Source: "..\open-numismat.dist\db\demo_bg.db"; DestDir: "{userdocs}\OpenNumismat
 Source: "..\open-numismat.dist\db\demo_tr.db"; DestDir: "{userdocs}\OpenNumismat"; DestName: "MyCollection.db"; Languages: tr; Flags: onlyifdoesntexist
 ;Source: "..\open-numismat.dist\db\demo_fa.db"; DestDir: "{userdocs}\OpenNumismat"; DestName: "MyCollection.db"; Languages: fa; Flags: onlyifdoesntexist
 Source: "..\open-numismat.dist\db\demo_sv.db"; DestDir: "{userdocs}\OpenNumismat"; DestName: "MyCollection.db"; Languages: sv; Flags: onlyifdoesntexist
+Source: "..\open-numismat.dist\db\demo_zh.db"; DestDir: "{userdocs}\OpenNumismat"; DestName: "MyCollection.db"; Languages: zh; Flags: onlyifdoesntexist
 Source: "..\open-numismat.dist\db\reference_en.ref"; DestDir: "{userdocs}\OpenNumismat"; DestName: "reference.ref"; Languages: en; Flags: onlyifdoesntexist
 Source: "..\open-numismat.dist\db\reference_ru.ref"; DestDir: "{userdocs}\OpenNumismat"; DestName: "reference.ref"; Languages: ru; Flags: onlyifdoesntexist
 Source: "..\open-numismat.dist\db\reference_uk.ref"; DestDir: "{userdocs}\OpenNumismat"; DestName: "reference.ref"; Languages: uk; Flags: onlyifdoesntexist
