@@ -56,7 +56,7 @@ class MainSettingsPage(QWidget):
                  ("Italiano", 'it'), ("Latviešu", 'lv'), ("Magyar", 'hu'),
                  ("Nederlands", 'nl'), ("Polski", 'pl'), ("Português", 'pt'),
                  ("Русский", 'ru'), ("Svenska", 'sv'), ("Türkçe", 'tr'),
-                 ("Український", 'uk'),
+                 ("Український", 'uk'), ("中文", 'zh'),
                  )
 
     def __init__(self, collection, parent=None):
