@@ -32,6 +32,7 @@ Name: bg; MessagesFile: "compiler:Languages\Bulgarian.isl"; InfoBeforeFile: lice
 Name: tr; MessagesFile: "compiler:Languages\Turkish.isl"; InfoBeforeFile: license_tr.txt
 ;Name: fa; MessagesFile: "compiler:Languages\Farsi.isl"; InfoBeforeFile: license_fa.txt
 Name: sv; MessagesFile: "compiler:Languages\Swedish.isl"; InfoBeforeFile: license_sv.txt
+Name: zh; MessagesFile: "compiler:Languages\ChineseSimplified.isl"; InfoBeforeFile: license_en.txt
 
 [CustomMessages]
 en.sendReport=Send a reports to author's web-site if any error occurred
@@ -135,6 +136,7 @@ Source: "..\open-numismat.dist\db\reference_bg.ref"; DestDir: "{userdocs}\OpenNu
 Source: "..\open-numismat.dist\db\reference_tr.ref"; DestDir: "{userdocs}\OpenNumismat"; DestName: "reference.ref"; Languages: tr; Flags: onlyifdoesntexist
 ;Source: "..\open-numismat.dist\db\reference_fa.ref"; DestDir: "{userdocs}\OpenNumismat"; DestName: "reference.ref"; Languages: fa; Flags: onlyifdoesntexist
 Source: "..\open-numismat.dist\db\reference_sv.ref"; DestDir: "{userdocs}\OpenNumismat"; DestName: "reference.ref"; Languages: sv; Flags: onlyifdoesntexist
+Source: "..\open-numismat.dist\db\reference_zh.ref"; DestDir: "{userdocs}\OpenNumismat"; DestName: "reference.ref"; Languages: zh; Flags: onlyifdoesntexist
 
 [Dirs]
 Name: "{userdocs}\OpenNumismat"
