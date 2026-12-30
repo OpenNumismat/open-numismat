@@ -139,6 +139,7 @@ class _Import2(QObject):
                 progressDlg.setMaximum(rows_count)
                 progressDlg.setLabelText(QApplication.translate('_Import2', "Importing from %s") % src)
 
+                imported_count = 0
                 for row in range(rows_count):
                     progressDlg.setValue(row)
                     if progressDlg.wasCanceled():
@@ -148,8 +149,10 @@ class _Import2(QObject):
                     self._setRecord(record, row)
                     # TODO: If record isn't filled, don't append it
                     model.appendRecord(record)
+                    imported_count += 1
 
                 progressDlg.reset()
+                self._showResult(imported_count, rows_count)
             else:
                 self.__invalidDbMessage(src)
 
@@ -173,6 +176,9 @@ class _Import2(QObject):
         raise NotImplementedError
 
     def _close(self, connection):
+        pass
+
+    def _showResult(self, imported_count, rows_count):
         pass
 
     def __errorMessage(self, message, text):
