@@ -3217,7 +3217,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Ext. fields</source>
-        <translation type="unfinished"/>
+        <translation>Campi est.</translation>
     </message>
     <message>
         <source>Import</source>
