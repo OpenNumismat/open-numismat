@@ -204,7 +204,7 @@
     </message>
     <message>
         <source>Are you sure to remove entry?</source>
-        <translation type="unfinished"/>
+        <translation>Sei sicuro di voler rimuovere la voce?</translation>
     </message>
     <message>
         <source>Don&apos;t show this again</source>
