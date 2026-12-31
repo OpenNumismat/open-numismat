@@ -1377,7 +1377,7 @@ and try again.</source>
     </message>
     <message>
         <source>NOK - Norwegian krone</source>
-        <translation type="unfinished"/>
+        <translation>NOK - Corona norvegese</translation>
     </message>
     <message>
         <source>PLN - Polish złoty</source>
