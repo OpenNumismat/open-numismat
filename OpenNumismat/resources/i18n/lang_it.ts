@@ -2141,7 +2141,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Failed to download: %s</source>
-        <translation type="unfinished"/>
+        <translation>Download non riuscito: %s</translation>
     </message>
     <message>
         <source>&amp;Open...</source>
