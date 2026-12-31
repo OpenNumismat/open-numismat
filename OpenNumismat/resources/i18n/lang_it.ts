@@ -1353,7 +1353,7 @@ and try again.</source>
     </message>
     <message>
         <source>CHF - Swiss franc</source>
-        <translation type="unfinished"/>
+        <translation>CHF - Franco svizzero</translation>
     </message>
     <message>
         <source>CZK - Czech koruna</source>
