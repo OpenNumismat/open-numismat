@@ -3694,7 +3694,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>as of %s</source>
-        <translation type="unfinished"/>
+        <translation>come al %s</translation>
     </message>
 </context>
 <context>
