@@ -3877,7 +3877,7 @@ Aggiungi una nuova pagina prima.</translation>
     <name>UpdaterTo11</name>
     <message>
         <source>Updating</source>
-        <translation type="unfinished"/>
+        <translation>Aggiornamento in corso</translation>
     </message>
     <message>
         <source>Something went wrong when updating. Please restart
