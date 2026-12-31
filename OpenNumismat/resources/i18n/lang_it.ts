@@ -1619,7 +1619,7 @@ Vuoi mandare un messaggio di errore agli autori?</translation>
     </message>
     <message>
         <source>Lot number</source>
-        <translation type="unfinished"/>
+        <translation>Numero di lotto</translation>
     </message>
     <message>
         <source>Counterparty</source>
