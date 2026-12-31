@@ -3808,7 +3808,7 @@ Aggiungi una nuova pagina prima.</translation>
     </message>
     <message>
         <source>First row is header (column names)</source>
-        <translation type="unfinished"/>
+        <translation>La prima riga è l&apos;intestazione (nomi delle colonne)</translation>
     </message>
 </context>
 <context>
