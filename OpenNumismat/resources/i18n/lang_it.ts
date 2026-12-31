@@ -1579,7 +1579,7 @@ Vuoi mandare un messaggio di errore agli autori?</translation>
     <name>ExtFields</name>
     <message>
         <source>Action</source>
-        <translation type="unfinished"/>
+        <translation>Azione</translation>
     </message>
     <message>
         <source>Date</source>
