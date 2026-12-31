@@ -1623,7 +1623,7 @@ Vuoi mandare un messaggio di errore agli autori?</translation>
     </message>
     <message>
         <source>Counterparty</source>
-        <translation type="unfinished"/>
+        <translation>Controparte</translation>
     </message>
     <message>
         <source>Info</source>
