@@ -3883,7 +3883,9 @@ Aggiungi una nuova pagina prima.</translation>
         <source>Something went wrong when updating. Please restart
 
 %s</source>
-        <translation type="unfinished"/>
+        <translation>Si è verificato un problema durante l&apos;aggiornamento. Riprova.
+
+%s</translation>
     </message>
 </context>
 <context>
