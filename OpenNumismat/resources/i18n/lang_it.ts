@@ -196,7 +196,7 @@
     </message>
     <message>
         <source>Add new empty record or clone current record?</source>
-        <translation type="unfinished"/>
+        <translation>Aggiungere un nuovo record vuoto o clonare il record corrente?</translation>
     </message>
     <message>
         <source>Clone</source>
