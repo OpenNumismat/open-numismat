@@ -2305,7 +2305,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Secret</source>
-        <translation type="unfinished"/>
+        <translation>Secret</translation>
     </message>
     <message>
         <source>AppID</source>
@@ -2333,7 +2333,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Key</source>
-        <translation type="unfinished"/>
+        <translation>Chiave</translation>
     </message>
     <message>
         <source>Client ID</source>
