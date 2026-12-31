@@ -1638,7 +1638,7 @@ Vuoi mandare un messaggio di errore agli autori?</translation>
     <name>ExtFieldsSettingsPage</name>
     <message>
         <source>Use prices table</source>
-        <translation type="unfinished"/>
+        <translation>Usa la tabella dei prezzi</translation>
     </message>
 </context>
 <context>
