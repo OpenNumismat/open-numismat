@@ -1603,7 +1603,7 @@ Vuoi mandare un messaggio di errore agli autori?</translation>
     </message>
     <message>
         <source>Shipping</source>
-        <translation type="unfinished"/>
+        <translation>Spedizione</translation>
     </message>
     <message>
         <source>Grade</source>
