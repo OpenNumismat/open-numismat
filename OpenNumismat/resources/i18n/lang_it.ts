@@ -2133,7 +2133,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Downloading AI model %s</source>
-        <translation type="unfinished"/>
+        <translation>Download del modello IA in corso: %s</translation>
     </message>
     <message>
         <source>Downloading AI model %s (%d MB)</source>
