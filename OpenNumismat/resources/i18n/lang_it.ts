@@ -1631,7 +1631,7 @@ Vuoi mandare un messaggio di errore agli autori?</translation>
     </message>
     <message>
         <source>Start bid</source>
-        <translation type="unfinished"/>
+        <translation>Offerta iniziale</translation>
     </message>
 </context>
 <context>
