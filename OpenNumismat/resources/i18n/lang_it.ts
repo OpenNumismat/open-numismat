@@ -508,7 +508,9 @@ Si prega di aggiornare OpenNumismat</translation>
         <source>Errors or damage detected:
 
 %s</source>
-        <translation type="unfinished"/>
+        <translation>Rilevati errori o danni:
+
+%s</translation>
     </message>
     <message>
         <source>Exporting records</source>
