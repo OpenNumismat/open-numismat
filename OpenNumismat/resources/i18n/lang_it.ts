@@ -270,7 +270,7 @@ Close the file and try again.</source>
     </message>
     <message>
         <source>Export to %s completed</source>
-        <translation type="unfinished"/>
+        <translation>Esportazione in %s completata</translation>
     </message>
     <message>
         <source>Saving...</source>
@@ -524,7 +524,7 @@ Si prega di aggiornare OpenNumismat</translation>
     </message>
     <message>
         <source>Export to %s completed</source>
-        <translation type="unfinished"/>
+        <translation>Esportazione in %s completata</translation>
     </message>
     <message>
         <source>Export to %s completed
