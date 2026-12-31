@@ -3854,7 +3854,7 @@ Aggiungi una nuova pagina prima.</translation>
     </message>
     <message>
         <source>(Untagged)</source>
-        <translation type="unfinished"/>
+        <translation>(Senza tag)</translation>
     </message>
 </context>
 <context>
