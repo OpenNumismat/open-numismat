@@ -5,7 +5,7 @@ import re
 
 from PySide6.QtCore import Qt, QUrl, QMargins
 from PySide6.QtGui import QDesktopServices, QImage
-from PySide6.QtWidgets import QDialog, QVBoxLayout
+from PySide6.QtWidgets import QApplication, QDialog, QVBoxLayout, QMessageBox
 from PySide6.QtWebEngineCore import QWebEnginePage
 from PySide6.QtWebEngineWidgets import QWebEngineView as QWebView
 
@@ -349,3 +349,9 @@ class ImportNumista(_Import2):
 
     def _close(self, connection):
         self.http.close()
+
+    def _showResult(self, imported_count, rows_count):
+        text = self.tr("Imported %d of %d records from Numista") % (
+            imported_count, rows_count)
+        title = QApplication.translate('_Import2', "Importing")
+        QMessageBox.information(self.parent(), title, text)
