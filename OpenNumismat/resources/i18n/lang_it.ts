@@ -2953,7 +2953,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Auction</source>
-        <translation type="unfinished"/>
+        <translation>Asta</translation>
     </message>
 </context>
 <context>
