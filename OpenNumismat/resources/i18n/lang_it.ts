@@ -196,7 +196,7 @@
     </message>
     <message>
         <source>Add new empty record or clone current record?</source>
-        <translation type="unfinished"/>
+        <translation>Aggiungere un nuovo record vuoto o clonare il record corrente?</translation>
     </message>
     <message>
         <source>Clone</source>
@@ -204,7 +204,7 @@
     </message>
     <message>
         <source>Are you sure to remove entry?</source>
-        <translation type="unfinished"/>
+        <translation>Sei sicuro di voler rimuovere la voce?</translation>
     </message>
     <message>
         <source>Don&apos;t show this again</source>
@@ -270,7 +270,7 @@ Close the file and try again.</source>
     </message>
     <message>
         <source>Export to %s completed</source>
-        <translation type="unfinished"/>
+        <translation>Esportazione in %s completata</translation>
     </message>
     <message>
         <source>Saving...</source>
@@ -508,7 +508,9 @@ Si prega di aggiornare OpenNumismat</translation>
         <source>Errors or damage detected:
 
 %s</source>
-        <translation type="unfinished"/>
+        <translation>Rilevati errori o danni:
+
+%s</translation>
     </message>
     <message>
         <source>Exporting records</source>
@@ -524,12 +526,13 @@ Si prega di aggiornare OpenNumismat</translation>
     </message>
     <message>
         <source>Export to %s completed</source>
-        <translation type="unfinished"/>
+        <translation>Esportazione in %s completata</translation>
     </message>
     <message>
         <source>Export to %s completed
 Images saved to %s</source>
-        <translation type="unfinished"/>
+        <translation>Esportazione in %s completata
+Immagini salvate in %s</translation>
     </message>
     <message>
         <source>File is open in another program or permission required.
@@ -931,7 +934,7 @@ L&apos;applicazione deve essere riavviata.</translation>
     </message>
     <message>
         <source>Currency</source>
-        <translation type="unfinished"/>
+        <translation>Valuta</translation>
     </message>
 </context>
 <context>
@@ -1163,7 +1166,7 @@ L&apos;applicazione deve essere riavviata.</translation>
     </message>
     <message>
         <source>Use your own &lt;a href=&apos;https://opennumismat.github.io/open-numismat/manual.html#sec8_4&apos;&gt;CAPI keys&lt;/a&gt; for extend limits.</source>
-        <translation type="unfinished"/>
+        <translation>Usa le tue &lt;a href=&apos;https://opennumismat.github.io/open-numismat/manual.html#sec8_4&apos;&gt;CAPI keys&lt;/a&gt; per estendere i limiti.</translation>
     </message>
     <message>
         <source>Daily request limit reached</source>
@@ -1337,11 +1340,11 @@ and try again.</source>
     </message>
     <message>
         <source>ARS - Argentine peso</source>
-        <translation type="unfinished"/>
+        <translation>ARS - Peso argentino</translation>
     </message>
     <message>
         <source>AUD - Australian dollar</source>
-        <translation type="unfinished"/>
+        <translation>AUD - Dollaro australiano</translation>
     </message>
     <message>
         <source>BYN - Belarusian ruble</source>
@@ -1349,11 +1352,11 @@ and try again.</source>
     </message>
     <message>
         <source>CAD - Canadian dollar</source>
-        <translation type="unfinished"/>
+        <translation>CAD - Dollaro Canadese</translation>
     </message>
     <message>
         <source>CHF - Swiss franc</source>
-        <translation type="unfinished"/>
+        <translation>CHF - Franco svizzero</translation>
     </message>
     <message>
         <source>CZK - Czech koruna</source>
@@ -1373,11 +1376,11 @@ and try again.</source>
     </message>
     <message>
         <source>INR - Indian rupee</source>
-        <translation type="unfinished"/>
+        <translation>INR - Rupia indiana</translation>
     </message>
     <message>
         <source>NOK - Norwegian krone</source>
-        <translation type="unfinished"/>
+        <translation>NOK - Corona norvegese</translation>
     </message>
     <message>
         <source>PLN - Polish złoty</source>
@@ -1528,7 +1531,7 @@ and try again.</source>
     </message>
     <message>
         <source>This tag has already been added</source>
-        <translation type="unfinished"/>
+        <translation>Questo tag è già stato aggiunto.</translation>
     </message>
     <message>
         <source>Enter value</source>
@@ -1576,7 +1579,7 @@ Vuoi mandare un messaggio di errore agli autori?</translation>
     <name>ExtFields</name>
     <message>
         <source>Action</source>
-        <translation type="unfinished"/>
+        <translation>Azione</translation>
     </message>
     <message>
         <source>Date</source>
@@ -1592,7 +1595,7 @@ Vuoi mandare un messaggio di errore agli autori?</translation>
     </message>
     <message>
         <source>Currency</source>
-        <translation type="unfinished"/>
+        <translation>Valuta</translation>
     </message>
     <message>
         <source>Total price</source>
@@ -1600,7 +1603,7 @@ Vuoi mandare un messaggio di errore agli autori?</translation>
     </message>
     <message>
         <source>Shipping</source>
-        <translation type="unfinished"/>
+        <translation>Spedizione</translation>
     </message>
     <message>
         <source>Grade</source>
@@ -1616,11 +1619,11 @@ Vuoi mandare un messaggio di errore agli autori?</translation>
     </message>
     <message>
         <source>Lot number</source>
-        <translation type="unfinished"/>
+        <translation>Numero di lotto</translation>
     </message>
     <message>
         <source>Counterparty</source>
-        <translation type="unfinished"/>
+        <translation>Controparte</translation>
     </message>
     <message>
         <source>Info</source>
@@ -1628,14 +1631,14 @@ Vuoi mandare un messaggio di errore agli autori?</translation>
     </message>
     <message>
         <source>Start bid</source>
-        <translation type="unfinished"/>
+        <translation>Offerta iniziale</translation>
     </message>
 </context>
 <context>
     <name>ExtFieldsSettingsPage</name>
     <message>
         <source>Use prices table</source>
-        <translation type="unfinished"/>
+        <translation>Usa la tabella dei prezzi</translation>
     </message>
 </context>
 <context>
@@ -2117,7 +2120,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Transparency will be lost when saving in the selected format. Continue?</source>
-        <translation type="unfinished"/>
+        <translation>La trasparenza andrà persa salvando nel formato selezionato. Continuare?</translation>
     </message>
     <message>
         <source>Image was changed. Save changes?</source>
@@ -2133,15 +2136,15 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Downloading AI model %s</source>
-        <translation type="unfinished"/>
+        <translation>Download del modello IA in corso: %s</translation>
     </message>
     <message>
         <source>Downloading AI model %s (%d MB)</source>
-        <translation type="unfinished"/>
+        <translation>Download del modello IA in corso: %s (%d MB)</translation>
     </message>
     <message>
         <source>Failed to download: %s</source>
-        <translation type="unfinished"/>
+        <translation>Download non riuscito: %s</translation>
     </message>
     <message>
         <source>&amp;Open...</source>
@@ -2239,7 +2242,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Transparency will be lost when saving in the selected format. Continue?</source>
-        <translation type="unfinished"/>
+        <translation>La trasparenza andrà persa salvando nel formato selezionato. Continuare?</translation>
     </message>
 </context>
 <context>
@@ -2298,15 +2301,15 @@ drag-n-drop to add an image)</source>
     <name>ImportSettingsPage</name>
     <message>
         <source>Use Colnect proxy for get images</source>
-        <translation type="unfinished"/>
+        <translation>Usa il proxy Colnect per scaricare le immagini.</translation>
     </message>
     <message>
         <source>Secret</source>
-        <translation type="unfinished"/>
+        <translation>Secret</translation>
     </message>
     <message>
         <source>AppID</source>
-        <translation type="unfinished"/>
+        <translation>AppID</translation>
     </message>
     <message>
         <source>Language</source>
@@ -2330,11 +2333,11 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Key</source>
-        <translation type="unfinished"/>
+        <translation>Chiave</translation>
     </message>
     <message>
         <source>Client ID</source>
-        <translation type="unfinished"/>
+        <translation>Client ID</translation>
     </message>
     <message>
         <source>Price currency</source>
@@ -2946,11 +2949,11 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Sell</source>
-        <translation type="unfinished"/>
+        <translation>Vendita</translation>
     </message>
     <message>
         <source>Auction</source>
-        <translation type="unfinished"/>
+        <translation>Asta</translation>
     </message>
 </context>
 <context>
@@ -3214,7 +3217,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>Ext. fields</source>
-        <translation type="unfinished"/>
+        <translation>Campi est.</translation>
     </message>
     <message>
         <source>Import</source>
@@ -3691,7 +3694,7 @@ Please update OpenNumismat</source>
     </message>
     <message>
         <source>as of %s</source>
-        <translation type="unfinished"/>
+        <translation>come al %s</translation>
     </message>
 </context>
 <context>
@@ -3805,7 +3808,7 @@ Aggiungi una nuova pagina prima.</translation>
     </message>
     <message>
         <source>First row is header (column names)</source>
-        <translation type="unfinished"/>
+        <translation>La prima riga è l&apos;intestazione (nomi delle colonne)</translation>
     </message>
 </context>
 <context>
@@ -3851,7 +3854,7 @@ Aggiungi una nuova pagina prima.</translation>
     </message>
     <message>
         <source>(Untagged)</source>
-        <translation type="unfinished"/>
+        <translation>(Senza tag)</translation>
     </message>
 </context>
 <context>
@@ -3877,13 +3880,15 @@ Aggiungi una nuova pagina prima.</translation>
     <name>UpdaterTo11</name>
     <message>
         <source>Updating</source>
-        <translation type="unfinished"/>
+        <translation>Aggiornamento in corso</translation>
     </message>
     <message>
         <source>Something went wrong when updating. Please restart
 
 %s</source>
-        <translation type="unfinished"/>
+        <translation>Si è verificato un problema durante l&apos;aggiornamento. Riprova.
+
+%s</translation>
     </message>
 </context>
 <context>
